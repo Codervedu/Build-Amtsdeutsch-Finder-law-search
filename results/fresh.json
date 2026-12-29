@@ -1,0 +1,142 @@
+{
+ "keywords-bare": {
+  "written_en": {
+   "questions": 40,
+   "in_1": 0.2,
+   "in_3": 0.3,
+   "in_5": 0.325,
+   "in_10": 0.35,
+   "mrr": 0.2714
+  },
+  "written_de": {
+   "questions": 40,
+   "in_1": 0.075,
+   "in_3": 0.125,
+   "in_5": 0.175,
+   "in_10": 0.275,
+   "mrr": 0.1308
+  }
+ },
+ "base-bare": {
+  "written_en_meaning": {
+   "questions": 40,
+   "in_1": 0.175,
+   "in_3": 0.3,
+   "in_5": 0.375,
+   "in_10": 0.5,
+   "mrr": 0.2731
+  },
+  "written_de_meaning": {
+   "questions": 40,
+   "in_1": 0.375,
+   "in_3": 0.475,
+   "in_5": 0.475,
+   "in_10": 0.525,
+   "mrr": 0.4369
+  }
+ },
+ "keywords": {
+  "written_en": {
+   "questions": 40,
+   "in_1": 0.175,
+   "in_3": 0.25,
+   "in_5": 0.275,
+   "in_10": 0.3,
+   "mrr": 0.2392
+  },
+  "written_de": {
+   "questions": 40,
+   "in_1": 0.225,
+   "in_3": 0.3,
+   "in_5": 0.375,
+   "in_10": 0.475,
+   "mrr": 0.2981
+  }
+ },
+ "base": {
+  "written_en_meaning": {
+   "questions": 40,
+   "in_1": 0.275,
+   "in_3": 0.55,
+   "in_5": 0.6,
+   "in_10": 0.675,
+   "mrr": 0.4403
+  },
+  "written_de_meaning": {
+   "questions": 40,
+   "in_1": 0.375,
+   "in_3": 0.55,
+   "in_5": 0.65,
+   "in_10": 0.7,
+   "mrr": 0.4881
+  }
+ },
+ "shipped-bare": {
+  "written_en_meaning": {
+   "questions": 40,
+   "in_1": 0.175,
+   "in_3": 0.4,
+   "in_5": 0.45,
+   "in_10": 0.6,
+   "mrr": 0.3198
+  },
+  "written_en": {
+   "questions": 40,
+   "in_1": 0.15,
+   "in_3": 0.35,
+   "in_5": 0.4,
+   "in_10": 0.55,
+   "mrr": 0.2862
+  },
+  "written_de_meaning": {
+   "questions": 40,
+   "in_1": 0.275,
+   "in_3": 0.4,
+   "in_5": 0.525,
+   "in_10": 0.65,
+   "mrr": 0.3874
+  },
+  "written_de": {
+   "questions": 40,
+   "in_1": 0.3,
+   "in_3": 0.375,
+   "in_5": 0.45,
+   "in_10": 0.575,
+   "mrr": 0.3844
+  }
+ },
+ "shipped": {
+  "written_en_meaning": {
+   "questions": 40,
+   "in_1": 0.375,
+   "in_3": 0.575,
+   "in_5": 0.625,
+   "in_10": 0.75,
+   "mrr": 0.4968
+  },
+  "written_en": {
+   "questions": 40,
+   "in_1": 0.375,
+   "in_3": 0.475,
+   "in_5": 0.625,
+   "in_10": 0.675,
+   "mrr": 0.479
+  },
+  "written_de_meaning": {
+   "questions": 40,
+   "in_1": 0.375,
+   "in_3": 0.575,
+   "in_5": 0.625,
+   "in_10": 0.75,
+   "mrr": 0.4977
+  },
+  "written_de": {
+   "questions": 40,
+   "in_1": 0.4,
+   "in_3": 0.575,
+   "in_5": 0.675,
+   "in_10": 0.775,
+   "mrr": 0.5246
+  }
+ }
+}

@@ -1,0 +1,941 @@
+# What a section is about, in everyday words: number | English | German. Written by an AI model from the titles and texts, not checked by a lawyer.
+[BGB]
+1|when a person starts to have rights: at birth|ab wann man Rechte hat: mit der Geburt
+2|at what age you are an adult|ab wann man volljährig und erwachsen ist
+7|where you officially live|wo man seinen Wohnsitz hat
+12|someone uses my name without permission|jemand benutzt meinen Namen
+13|who counts as a private customer|wer als Privatkunde, also Verbraucher gilt
+14|who counts as a business|wer als Unternehmer gilt
+21|founding a club|einen Verein gründen
+26|who runs a club, the board|Vorstand eines Vereins
+31a|are volunteers in a club liable for mistakes|haften Ehrenamtliche im Verein für Fehler
+32|members' meeting and voting in a club|Mitgliederversammlung und Abstimmung im Verein
+39|leaving a club, ending membership|aus dem Verein austreten, Mitgliedschaft kündigen
+90a|animals are not things|Tiere sind keine Sachen
+104|who cannot make valid contracts: small children, serious mental illness|wer keine Verträge schließen kann: kleine Kinder, schwere psychische Krankheit
+105|a contract signed by someone who did not know what they were doing|Vertrag von jemandem, der nicht wusste, was er tut
+105a|small everyday purchases by people with a mental disability|kleine Einkäufe von Menschen mit geistiger Behinderung
+107|children and teenagers need their parents' consent to buy something|Kinder und Jugendliche brauchen beim Kauf die Erlaubnis der Eltern
+108|child bought something without asking the parents|Kind hat ohne Erlaubnis der Eltern etwas gekauft oder abgeschlossen
+110|what children may buy with their pocket money|was Kinder von ihrem Taschengeld kaufen dürfen
+113|teenager with a job, may sign by themselves|Jugendliche mit Job dürfen selbst unterschreiben
+118|it was only a joke, I did not mean it|es war nur ein Scherz
+119|I made a mistake when ordering, wrong price or typing error|beim Bestellen geirrt, vertippt, falscher Preis
+121|how quickly I must act after I notice my mistake|wie schnell ich nach einem Irrtum handeln muss
+122|who pays when I cancel because of my own mistake|wer zahlt, wenn ich wegen meines Irrtums zurücktrete
+123|I was lied to or threatened into signing|ich wurde belogen, getäuscht oder bedroht und habe unterschrieben
+124|how long I can cancel after being lied to|wie lange kann ich nach einer Täuschung anfechten
+125|agreement not in writing although it had to be|Vertrag war nicht schriftlich, obwohl das nötig war
+126|what "in writing" means, signature by hand|was schriftlich bedeutet, eigenhändige Unterschrift
+126a|electronic signature instead of paper|elektronische Signatur statt Papier
+126b|is an e-mail or text message enough|reicht eine E-Mail oder Nachricht
+130|when does a letter count as received|wann gilt ein Brief als angekommen, Zugang im Briefkasten
+134|contract about something illegal|Vertrag über etwas Verbotenes
+138|unfair or extreme price, taking advantage of someone|Wucher, viel zu hoher Preis, Notlage ausgenutzt
+145|is an offer binding|bin ich an mein Angebot gebunden
+147|how long an offer stays open|wie lange gilt ein Angebot
+150|late or changed yes to an offer|zu spät oder mit Änderungen angenommen
+151|contract without saying yes out loud|Vertrag ohne ausdrückliche Zusage
+156|buying at an auction|bei einer Versteigerung kaufen
+164|signing for another person|für jemand anderen unterschreiben
+167|giving someone the power to act for me|jemandem eine Vollmacht geben
+168|taking back a power of attorney|eine Vollmacht zurücknehmen
+177|someone signed for me without being allowed to|jemand hat ohne Erlaubnis in meinem Namen unterschrieben
+179|I signed for someone without permission, must I pay|ohne Vollmacht unterschrieben, muss ich selbst zahlen
+187|which day a deadline starts|ab welchem Tag eine Frist zählt
+188|which day a deadline ends|an welchem Tag eine Frist endet
+193|deadline falls on a weekend or public holiday|Frist endet am Wochenende oder Feiertag
+195|how many years until an old bill or claim is too old|nach wie vielen Jahren eine alte Rechnung oder Forderung verjährt
+197|claims that last thirty years, for example after a court judgment|Ansprüche, die dreißig Jahre gelten, zum Beispiel nach einem Urteil
+199|from when the years for an old claim are counted|ab wann die Verjährung läuft, Jahresende
+203|time stops while we negotiate|Verjährung steht still, solange verhandelt wird
+204|court action or payment order stops a claim from getting too old|Klage oder Mahnbescheid stoppt die Verjährung
+212|paying a part makes the time start again|Teilzahlung lässt die Verjährung neu beginnen
+214|refusing to pay because the claim is too old|Zahlung verweigern, weil die Forderung zu alt ist
+226|using a right only to annoy someone|ein Recht nur benutzen, um jemanden zu ärgern
+227|defending myself against an attack|sich gegen einen Angriff wehren, Notwehr
+229|taking the law into my own hands, holding a thief|selbst eingreifen, einen Dieb festhalten
+241a|I got goods I never ordered, must I pay or send them back|Ware bekommen, die ich nie bestellt habe
+242|fairness and good faith|Treu und Glauben, faires Verhalten
+246|legal interest rate|gesetzlicher Zinssatz
+247|base interest rate|Basiszinssatz
+249|what compensation covers, repairing the damage|welchen Schaden muss man ersetzen, Reparatur nach Unfall
+252|money I would have earned, lost profit|entgangener Gewinn, verpasster Verdienst
+253|money for pain and suffering|Schmerzensgeld
+254|I was partly to blame for the damage|Mitschuld am Schaden
+266|paying in small parts without agreement|in Teilen zahlen ohne Absprache
+267|someone else pays my debt|jemand anderes zahlt meine Schulden
+269|where something has to be delivered or picked up|wo geliefert oder abgeholt werden muss
+270|who bears the risk when money gets lost on the way|wer trägt das Risiko, wenn Geld unterwegs verloren geht
+270a|extra fee for paying by card or direct debit|Gebühr für Zahlung mit Karte oder Lastschrift
+271|when do I have to pay or deliver if no date was set|wann muss ich zahlen oder liefern, wenn kein Datum vereinbart ist
+271a|longest payment terms between companies|längste Zahlungsfristen zwischen Firmen
+273|keeping back my part until the other side does theirs|meine Leistung zurückhalten, bis der andere liefert
+275|something has become impossible to deliver|etwas ist unmöglich geworden
+276|liable for intent and carelessness|Haftung bei Absicht und Fahrlässigkeit
+278|liable for mistakes of my helpers or staff|Haftung für Fehler meiner Mitarbeiter und Helfer
+280|compensation because a contract was broken|Schadensersatz, weil ein Vertrag verletzt wurde
+281|compensation instead of delivery after a deadline|Schadensersatz statt Lieferung nach einer Frist
+284|costs that were for nothing|vergebliche Kosten zurückbekommen
+286|when someone is officially late with payment, reminder|ab wann jemand mit der Zahlung in Verzug ist, Mahnung
+288|interest and a flat fee when a bill is paid late|Zinsen und Pauschale, wenn eine Rechnung zu spät bezahlt wird
+293|customer does not accept the goods|Kunde nimmt die Ware nicht an
+305|when small print becomes part of the contract|wann das Kleingedruckte gilt
+305c|surprising or unclear small print|überraschende oder unklare Klauseln
+306|what happens if a clause is not valid|was passiert, wenn eine Klausel ungültig ist
+307|unfair terms in standard contracts|unfaire Klauseln in Standardverträgen
+308|forbidden terms in small print, part one|verbotene Klauseln im Kleingedruckten, zum Beispiel lange Lieferfrist
+309|forbidden terms: price rises, automatic renewal, notice periods of subscriptions|verbotene Klauseln: Preiserhöhung, automatische Verlängerung und Kündigungsfrist von Abos
+311b|buying a house needs a notary|Hauskauf nur beim Notar
+312a|caller must say who they are, extra charges only with my clear yes|Anrufer muss sich vorstellen, Zusatzkosten nur mit Zustimmung
+312b|contracts signed at my front door or on the street|Haustürgeschäft, Vertrag an der Haustür oder auf der Straße
+312c|contracts made online or by phone|Vertrag im Internet oder am Telefon
+312d|what an online shop must tell me before I buy|was ein Online-Shop vor dem Kauf sagen muss
+312f|confirmation of my order in writing|schriftliche Bestätigung der Bestellung
+312g|right to send back things bought online or at the door, and exceptions|Rückgabe bei Online-Kauf oder Haustürgeschäft und Ausnahmen
+312i|duties of online shops, order confirmation by e-mail|Pflichten von Online-Shops, Bestellbestätigung
+312j|the order button must say that it costs money|Bestellknopf muss sagen, dass es Geld kostet
+312k|button to cancel a subscription online|Kündigungsbutton, Abo oder Vertrag im Internet kündigen
+313|the situation has changed completely since we signed|die Lage hat sich seit dem Vertrag völlig geändert
+314|leaving a long contract at once for an important reason, for example a gym|laufenden Vertrag aus wichtigem Grund sofort kündigen, zum Beispiel Fitnessstudio
+315|one side sets the price alone|eine Seite legt den Preis allein fest
+320|not paying until the other side delivers|nicht zahlen, bis geliefert wird
+323|getting out of a contract because nothing or something faulty was delivered|vom Vertrag zurücktreten, weil nicht oder fehlerhaft geliefert wurde
+326|no payment if the thing cannot be delivered|kein Geld, wenn nicht geliefert werden kann
+327b|when an app, download or streaming must be available|wann App, Download oder Streaming bereitstehen muss
+327e|faulty software, app or game|fehlerhafte Software, App oder Spiel
+327f|updates for apps and software|Updates für Apps und Software
+327i|my rights when an app or download does not work|meine Rechte, wenn App oder Download nicht funktioniert
+327r|provider changes an app or streaming service|Anbieter ändert die App oder den Streamingdienst
+339|contract penalty|Vertragsstrafe
+343|penalty is far too high|Vertragsstrafe ist viel zu hoch
+346|giving everything back after leaving a contract|nach dem Rücktritt alles zurückgeben
+355|14 days to change my mind and cancel a purchase|14 Tage Widerruf, Kauf rückgängig machen
+356|when the 14 days start, what if the shop did not tell me|wann die 14 Tage beginnen, fehlende Widerrufsbelehrung
+356a|button to withdraw from an online purchase|Knopf für den Widerruf im Online-Shop
+356b|cancelling a loan within 14 days|Kredit widerrufen
+357|who pays for sending the parcel back, when do I get my money|wer zahlt die Rücksendung, wann kommt das Geld zurück
+357a|I used the goods before returning them, must I pay|Ware vor der Rückgabe benutzt, muss ich etwas zahlen
+358|loan is cancelled together with the purchase|Kredit fällt mit dem Kauf weg
+362|debt is paid when the other side has received it|Schuld ist bezahlt, wenn das Geld da ist
+368|right to a receipt|Recht auf eine Quittung
+387|setting off what we owe each other|gegenseitige Schulden verrechnen
+397|letting someone off a debt|Schulden erlassen
+398|selling or passing on a claim, for example to a debt collector|Forderung weitergeben, zum Beispiel an ein Inkassobüro
+410|new creditor must prove that I owe them|neuer Gläubiger muss die Abtretung beweisen
+421|several people owe the whole sum together, flat share|mehrere haften gemeinsam für alles, zum Beispiel WG
+426|sharing a debt fairly between people who owe together|gemeinsame Schulden untereinander aufteilen
+433|duties when buying and selling|Pflichten bei Kauf und Verkauf
+434|when goods count as faulty|wann eine Ware als mangelhaft gilt
+437|my rights when something I bought is broken|meine Rechte, wenn das Gekaufte kaputt ist
+438|how long I can complain about faulty goods, two years|wie lange man Mängel reklamieren kann, Gewährleistung zwei Jahre
+439|repair or replacement of a faulty product|Reparatur oder Umtausch bei fehlerhafter Ware
+440|repair failed twice, money back|Reparatur zweimal fehlgeschlagen, Geld zurück
+441|paying less for a faulty product|Preis mindern bei fehlerhafter Ware
+442|I knew about the fault when I bought it|ich kannte den Mangel beim Kauf
+443|guarantee from the maker or shop|Garantie vom Hersteller oder Händler
+444|private seller excludes liability, but hid a fault|Verkauf ohne Gewährleistung, Mangel verschwiegen
+446|who bears the risk after handing over|wer trägt nach der Übergabe das Risiko
+447|parcel lost or damaged on the way|Paket verloren oder beim Versand beschädigt
+448|who pays for delivery, notary and land register|wer zahlt Lieferung, Notar und Grundbuch
+449|goods belong to the seller until paid|Ware gehört dem Verkäufer bis zur Zahlung
+474|buying from a shop as a private person|als Privatperson beim Händler kaufen
+475|how fast a shop must deliver, extra rules for shop purchases|wie schnell ein Händler liefern muss
+475b|updates for a smartphone, smart TV or watch|Updates für Smartphone, Fernseher oder Uhr
+476|shop cannot take away my rights, used goods|Händler kann Rechte nicht ausschließen, gebrauchte Ware
+477|who must prove that the product was faulty from the start|wer beweisen muss, dass die Ware von Anfang an kaputt war
+479|what a guarantee must say|was in einer Garantie stehen muss
+479b|maker must repair the product|Hersteller muss reparieren, Recht auf Reparatur
+479c|spare parts|Ersatzteile
+480|swapping things|Tauschen
+488|borrowing money, paying back a loan|Geld leihen, Kredit zurückzahlen
+489|ending a loan early, after ten years|Kredit vorzeitig kündigen, nach zehn Jahren
+495|changing my mind about a loan|Kreditvertrag widerrufen, Bedenkzeit
+498|bank demands the whole loan because I missed payments|Bank verlangt den ganzen Kredit wegen fehlender Raten
+500|paying back a loan early|Kredit früher zurückzahlen
+502|fee for paying back a loan early|Gebühr für vorzeitige Rückzahlung
+504|overdraft on a bank account|Dispokredit
+505|account overdrawn without agreement|Konto ohne Absprache überzogen
+505a|bank must check if I can afford the loan|Bank muss prüfen, ob ich den Kredit zahlen kann
+506|paying later or in instalments, leasing|später oder in Raten zahlen, Leasing
+516|giving a present|etwas verschenken
+518|promise of a gift needs a notary|Schenkungsversprechen nur mit Notar
+528|giver has become poor and wants the gift back|Geschenk zurückfordern, weil man arm geworden ist
+530|taking back a gift because of ingratitude|Geschenk zurückfordern wegen Undank
+535|what landlord and tenant owe each other, repairs|Pflichten von Vermieter und Mieter, Reparaturen
+536|paying less rent because something is broken, mould, noise, no heating|Miete mindern bei Mangel, Schimmel, Lärm, Heizung kaputt
+536a|landlord pays for damage or for repairs I ordered myself|Schadensersatz vom Vermieter, selbst reparieren lassen
+536b|I knew about the fault when I moved in|Mangel beim Einzug schon bekannt
+536c|telling the landlord about damage in the flat|Schaden in der Wohnung dem Vermieter melden
+537|I cannot use the flat, do I still pay, moving out early|trotzdem Miete zahlen, wenn ich nicht da bin, früher ausziehen
+538|normal wear and tear in a flat|normale Abnutzung der Wohnung, Kratzer
+539|money for things I built into the flat|Geld für eigene Einbauten in der Wohnung
+540|giving the rented flat to someone else, subletting|Wohnung untervermieten, an andere weitergeben
+541|landlord wants me to stop using the flat wrongly|falsche Nutzung der Wohnung unterlassen
+543|ending a rental contract at once, unpaid rent|fristlose Kündigung der Wohnung, Miete nicht bezahlt
+545|staying in the flat after the contract ended|nach Vertragsende einfach wohnen bleiben
+546|giving back the flat and keys when moving out|Wohnung und Schlüssel beim Auszug zurückgeben
+546a|I moved out too late, what do I pay|zu spät ausgezogen, was muss ich zahlen
+547|rent paid in advance back|im Voraus bezahlte Miete zurück
+548|six months for claims after moving out|sechs Monate für Ansprüche nach dem Auszug
+549|which rules apply to student halls and holiday homes|welche Regeln für Wohnheim und möblierte Zimmer gelten
+550|rental contract not in writing|Mietvertrag nicht schriftlich
+551|how high the deposit may be, paying it in three parts|Höhe der Kaution, Kaution in drei Raten zahlen
+553|taking in a flatmate or subtenant|Mitbewohner oder Untermieter aufnehmen
+554|charging point, balcony solar panel, changes for disabled people|Ladestation, Balkonkraftwerk, barrierefreier Umbau
+555a|repairs in the building that I must allow|Reparaturen im Haus, die ich dulden muss
+555b|what counts as modernisation|was als Modernisierung zählt, Dämmung, neue Fenster
+555c|landlord must announce building work three months before|Bauarbeiten drei Monate vorher ankündigen
+555d|do I have to accept building work, dust and noise|muss ich Bauarbeiten, Lärm und Modernisierung dulden
+555e|leaving because of modernisation|wegen Modernisierung kündigen
+556|running costs, yearly bill and its deadline|Nebenkostenabrechnung und Frist
+556a|how running costs are split between flats|wie Nebenkosten auf Wohnungen verteilt werden
+556b|which day the rent is due|bis wann die Miete bezahlt sein muss
+556d|rent limit for new contracts, rent brake|Mietpreisbremse, Höchstmiete beim Einzug
+556e|rent of the tenant before me|Miete des Vormieters
+556f|no rent limit for new buildings|keine Mietpreisbremse bei Neubau
+556g|getting back rent that was too high|zu viel gezahlte Miete zurückfordern
+557|ways the rent can go up|wie die Miete steigen darf
+557a|rent goes up by fixed steps|Staffelmiete, Miete steigt in Stufen
+557b|rent linked to inflation|Indexmiete, Miete steigt mit der Inflation
+558|raising the rent to the local level, limit in three years|Mieterhöhung bis zur ortsüblichen Miete, Grenze in drei Jahren
+558a|landlord must give reasons for a rent increase|Mieterhöhung muss begründet werden
+558b|do I have to agree to a rent increase, how long to think|muss ich der Mieterhöhung zustimmen, Bedenkzeit
+558c|local rent table|Mietspiegel
+559|higher rent after modernisation|höhere Miete nach Modernisierung
+559e|higher rent because of a new heating system|höhere Miete wegen neuer Heizung
+560|higher advance payments for running costs|höhere Vorauszahlung für Nebenkosten
+561|leaving because the rent goes up|wegen Mieterhöhung kündigen
+562|landlord keeps my furniture for unpaid rent|Vermieter behält Möbel wegen Mietschulden
+563|tenant dies, partner or family can stay|Mieter gestorben, Partner und Familie bleiben in der Wohnung
+564|tenant dies, heirs and the flat|Mieter gestorben, Erben und die Wohnung
+566|new owner, house sold, contract goes on|neuer Eigentümer, Haus verkauft, Mietvertrag gilt weiter
+566a|deposit after the house was sold|Kaution nach Verkauf des Hauses
+568|ending a rental contract must be in writing|Wohnung schriftlich kündigen, Unterschrift
+569|thrown out at once: health danger, rent debts, paying later|fristlos raus: Gesundheit, Mietschulden, nachzahlen
+573|when a landlord may end the contract, own use|wann der Vermieter kündigen darf, Eigenbedarf
+573a|landlord lives in the same house|Vermieter wohnt im selben Haus
+573c|notice period for a flat, how many months|Kündigungsfrist für die Wohnung, wie viele Monate
+574|objecting to losing my home, hardship|Widerspruch gegen die Kündigung der Wohnung, Härtefall
+574b|deadline for the objection|Frist für den Widerspruch
+575|rental contract with an end date|Mietvertrag mit festem Ende, Zeitmietvertrag
+576|flat from my employer|Wohnung vom Arbeitgeber, Werkswohnung
+577|tenant may buy the flat first|Vorkaufsrecht, Mieter darf die Wohnung zuerst kaufen
+577a|flat was turned into a condominium and sold, how long am I safe|Wohnung umgewandelt und verkauft, wie lange bin ich geschützt
+580a|notice for shops, offices and garages|Kündigungsfrist für Laden, Büro und Garage
+598|lending something to a friend for free|einem Freund etwas kostenlos leihen
+604|getting back what I lent|Verliehenes zurückbekommen
+611a|what makes someone an employee|wann man Arbeitnehmer ist, Scheinselbständigkeit
+612|pay was never agreed|Lohn wurde nicht vereinbart
+612a|boss must not punish me for using my rights|Chef darf mich nicht bestrafen, weil ich Rechte nutze
+613a|my company was sold, what about my job|Firma wurde verkauft, was wird aus meinem Job
+614|when wages are due|wann der Lohn kommen muss
+615|employer has no work for me, do I get paid|keine Arbeit da, bekomme ich trotzdem Lohn
+616|paid time off for a wedding, funeral or sick child|bezahlt frei wegen Hochzeit, Todesfall oder krankem Kind
+618|safe workplace|sicherer Arbeitsplatz
+619a|I broke something at work|ich habe bei der Arbeit etwas kaputt gemacht
+622|notice period for a job, trial period|Kündigungsfrist im Job, Probezeit
+623|dismissal by e-mail, chat or by word of mouth|Kündigung per E-Mail, Chat oder mündlich
+625|working on after the contract ended|nach Vertragsende einfach weiterarbeiten
+626|ending a job at once for a serious reason, theft|fristlose Kündigung im Job, Diebstahl
+629|time off for job interviews|frei für Vorstellungsgespräche
+630|reference at the end of a job|Zeugnis am Ende der Arbeit
+630c|doctor must inform me about costs and mistakes|Arzt muss über Kosten und Fehler informieren
+630d|treatment only with my consent|Behandlung nur mit Einwilligung
+630e|doctor must explain risks|Arzt muss über Risiken aufklären
+630f|what the doctor must write down|was der Arzt aufschreiben muss
+630g|seeing my medical records|Patientenakte einsehen
+630h|who must prove a medical mistake|wer einen Behandlungsfehler beweisen muss
+631|hiring a craftsman or repair shop|Handwerker oder Werkstatt beauftragen
+632|no price was agreed with the craftsman, cost estimate|kein Preis mit dem Handwerker vereinbart, Kostenvoranschlag
+632a|paying a builder in parts|Abschlag für Handwerker
+634|bad work by a craftsman, my rights|Pfusch vom Handwerker, meine Rechte
+634a|how long a builder is liable for faults|wie lange ein Handwerker für Mängel haftet
+635|craftsman must fix the fault|Handwerker muss nachbessern
+637|fixing it myself and sending the bill|selbst reparieren lassen und Kosten verlangen
+640|accepting finished work|Abnahme der fertigen Arbeit
+641|when the craftsman gets paid|wann der Handwerker sein Geld bekommt
+648|cancelling an order with a craftsman|Auftrag an Handwerker kündigen
+649|bill is much higher than the estimate|Rechnung viel höher als der Kostenvoranschlag
+650f|builder wants security for payment|Bauhandwerker verlangt Sicherheit
+650i|building a house as a private person|als Privatperson ein Haus bauen
+651a|what counts as a package holiday|was eine Pauschalreise ist
+651e|giving my trip to someone else|Reise auf jemand anderen übertragen
+651f|holiday gets more expensive after booking|Reise wird nach der Buchung teurer
+651h|cancelling a holiday before it starts|Reise vor dem Beginn stornieren
+651i|holiday was bad, my rights|schlechter Urlaub, Rechte bei Reisemängeln
+651m|money back for a bad hotel|Geld zurück wegen schlechtem Hotel
+651n|compensation for a ruined holiday|Schadensersatz für verdorbenen Urlaub
+651r|travel company goes bankrupt|Reiseveranstalter ist pleite
+652|when an estate agent earns a fee|wann ein Makler sein Geld bekommt
+656c|agent works for buyer and seller|Makler arbeitet für Käufer und Verkäufer
+656d|who pays the agent when buying a house|wer zahlt den Makler beim Hauskauf
+657|public reward, for example for a lost cat|öffentliche Belohnung, zum Beispiel für entlaufene Katze
+661a|letter says I have won a prize|Post verspricht mir einen Gewinn
+670|getting back what I spent for someone|Auslagen zurückbekommen
+675f|contract for a bank account|Vertrag für ein Bankkonto
+675h|closing a bank account|Bankkonto kündigen
+675j|cancelling a payment or direct debit|Zahlung oder Lastschrift stoppen
+675p|can I call back a bank transfer|kann ich eine Überweisung zurückholen
+675s|how long a bank transfer takes|wie lange eine Überweisung dauert
+675u|money taken from my account without my permission|Geld wurde ohne Erlaubnis vom Konto abgebucht
+675v|card stolen, how much do I lose|Karte gestohlen, wie viel zahle ich selbst
+675x|getting a direct debit back within eight weeks|Lastschrift zurückholen, acht Wochen
+675y|bank sent the money to the wrong account|Bank hat Geld falsch überwiesen
+677|helping someone without being asked|jemandem ungefragt helfen
+683|money back for helping someone|Kosten erstattet für ungefragte Hilfe
+701|things stolen in a hotel|Sachen im Hotel gestohlen
+705|doing business together with friends|mit Freunden zusammen ein Geschäft betreiben, GbR
+709|who puts in how much and shares profit|Beiträge und Gewinn der Partner
+721|partners pay business debts with private money|Partner haften privat für Schulden der GbR
+725|leaving a business partnership|aus der GbR aussteigen
+749|ending shared ownership, for example a car or house|gemeinsames Eigentum auflösen, Auto oder Haus
+762|betting and gambling debts|Wettschulden und Spielschulden
+765|vouching for someone's debt|für Schulden von jemandem bürgen
+766|guarantee for someone must be in writing|Bürgschaft nur schriftlich
+779|settling a dispute by giving way on both sides|Streit durch Vergleich beenden
+781|I signed that I owe money|Schuldschein, Schuldanerkenntnis
+812|money sent to the wrong person, paid by mistake|Geld versehentlich gezahlt, an Falschen überwiesen
+814|I paid although I knew I did not owe it|gezahlt, obwohl ich wusste, dass ich nicht muss
+818|the money is already spent|das Geld ist schon ausgegeben
+823|someone injured me or damaged my things|jemand hat mich verletzt oder etwas beschädigt
+826|harming someone on purpose|jemandem absichtlich schaden
+828|do children have to pay for damage, football through a window|müssen Kinder für Schäden zahlen, Ball durchs Fenster
+831|employer pays for damage done by workers|Chef haftet für Schäden durch Mitarbeiter
+832|are parents liable for their children|Eltern haften für ihre Kinder, Aufsichtspflicht
+833|dog, cat or horse hurts someone or breaks something|Hund, Katze oder Pferd verletzt jemanden oder macht etwas kaputt
+836|roof tile falls on a car|Dachziegel fällt auf ein Auto
+839|public office made a mistake, compensation from the state|Amt hat einen Fehler gemacht, Schadensersatz vom Staat
+840|several people caused the damage|mehrere haben den Schaden verursacht
+844|killed in an accident, money for the family|bei Unfall getötet, Geld für die Familie
+858|someone takes my things or changes my locks|jemand nimmt mir etwas weg oder tauscht das Schloss
+859|car parked on my private space, taking things back at once|Auto auf meinem Privatparkplatz, Sachen sofort zurückholen
+861|getting back things that were taken from me|weggenommene Sachen zurückverlangen
+873|house belongs to me only with entry in the land register|Haus gehört mir erst mit Eintrag im Grundbuch
+903|owner may do what they like with their property|Eigentümer darf mit seiner Sache machen, was er will
+904|damaging something to prevent greater harm|etwas beschädigen, um Schlimmeres zu verhindern
+906|smell, smoke and noise from the neighbours|Geruch, Rauch und Lärm vom Nachbarn
+907|dangerous building next door|gefährliche Anlage nebenan
+910|branches and roots from next door|Äste und Wurzeln vom Nachbargrundstück
+911|fruit falling into my garden|Obst fällt in meinen Garten
+912|neighbour built over the border|Nachbar hat über die Grenze gebaut
+917|my land has no road, crossing the neighbour's land|kein Zugang zur Straße, über Nachbargrundstück gehen
+921|shared fence or wall|gemeinsamer Zaun oder Mauer
+923|tree on the border|Baum auf der Grenze
+929|becoming the owner of something I bought|Eigentümer werden, wenn man etwas kauft
+932|bought something that did not belong to the seller|etwas gekauft, das dem Verkäufer nicht gehörte
+935|bought stolen goods, for example a bike|gestohlene Ware gekauft, zum Beispiel Fahrrad
+937|keeping something for ten years|etwas zehn Jahre lang behalten
+958|taking things from the street or rubbish|Sachen vom Sperrmüll mitnehmen
+965|found something, must I report it|etwas gefunden, muss ich es melden
+966|looking after a found thing|Fundsache aufbewahren
+967|handing it in at the lost property office|Fund beim Fundbüro abgeben
+970|money back for costs with a found thing|Kosten für die Fundsache erstattet
+971|reward for finding something|Finderlohn
+973|may I keep what I found after six months|darf ich Gefundenes nach sechs Monaten behalten
+978|found something on a train, bus or in an office|in Bahn, Bus oder Behörde etwas gefunden
+984|finding a treasure|einen Schatz finden
+985|owner wants the thing back|Eigentümer will seine Sache zurück
+1004|making someone stop disturbing my property|Störung stoppen, jemand soll aufhören, Unterlassung
+1297|broken engagement|Verlobung gelöst
+1301|giving back engagement gifts and ring|Verlobungsring und Geschenke zurück
+1303|minimum age to marry|ab welchem Alter man heiraten darf
+1306|being married already|schon verheiratet
+1307|marrying a relative|Verwandte heiraten
+1309|paper foreigners need to marry in Germany|Papier für Ausländer zum Heiraten, Ehefähigkeitszeugnis
+1310|marrying at the registry office|Heiraten im Standesamt
+1314|ending a marriage because of force or lies|Ehe aufheben wegen Zwang oder Täuschung, Zwangsehe
+1353|living together as a married couple|als Ehepaar zusammenleben
+1355|which surname after the wedding, double name|Nachname nach der Hochzeit, Doppelname
+1357|does my spouse's shopping also bind me|muss ich für Käufe meines Ehepartners zahlen
+1358|deciding for my sick spouse in hospital|für den kranken Ehepartner im Krankenhaus entscheiden
+1360|spouses support the family|Ehepartner sorgen für den Unterhalt der Familie
+1361|money while separated but still married|Unterhalt während der Trennung
+1361a|who gets the furniture when we separate|wer bekommt bei Trennung die Möbel
+1361b|who stays in the flat when we separate, violence|wer bleibt bei Trennung in der Wohnung, Gewalt
+1363|what belongs to whom in a marriage|was wem in der Ehe gehört
+1365|spouse sells the house without asking|Ehepartner verkauft das Haus ohne zu fragen
+1378|sharing what was earned during the marriage|Zugewinn teilen, Vermögen nach der Ehe
+1408|marriage contract|Ehevertrag
+1564|only a court can divorce a couple|Scheidung nur durch das Gericht
+1565|when a marriage has failed, separation for a year|wann eine Ehe gescheitert ist, Trennungsjahr
+1566|divorce after one or three years apart|Scheidung nach einem oder drei Jahren Trennung
+1567|living apart in the same flat|getrennt leben in derselben Wohnung
+1568a|who keeps the flat after a divorce|wer behält nach der Scheidung die Wohnung
+1569|everyone must support themselves after a divorce|nach der Scheidung selbst für sich sorgen
+1570|money after divorce for looking after a child|Unterhalt nach der Scheidung wegen Kinderbetreuung
+1573|money after divorce when I find no job|Unterhalt nach der Scheidung ohne Arbeit
+1578b|how long to pay an ex-spouse|wie lange man für den Ex-Partner zahlt
+1579|no money for an ex with a new partner|kein Unterhalt bei neuem Partner oder grobem Unrecht
+1586|ex-spouse marries again|Ex-Partner heiratet wieder
+1591|who is the legal mother|wer die Mutter ist
+1592|who is the legal father|wer der Vater ist
+1594|recognising a child as mine|Vaterschaft anerkennen
+1598a|paternity test|Vaterschaftstest
+1600|challenging paternity, I am not the father|Vaterschaft anfechten, ich bin nicht der Vater
+1601|relatives must support each other|Verwandte müssen füreinander zahlen
+1602|when children or parents need support|wer Unterhalt braucht
+1603|I earn too little to pay maintenance|zu wenig Geld, um Unterhalt zu zahlen
+1605|asking how much my relative earns|Auskunft über das Einkommen verlangen
+1606|parents share child support|Eltern teilen sich den Kindesunterhalt
+1610|how much maintenance, paying for studies|wie viel Unterhalt, Eltern zahlen Ausbildung und Studium
+1611|do I have to pay for a parent who neglected me|muss ich für Eltern zahlen, die sich nie gekümmert haben
+1612a|minimum child support|Mindestunterhalt für Kinder
+1612b|child benefit counts towards child support|Kindergeld wird auf den Unterhalt angerechnet
+1613|child support for past months|Unterhalt für die Vergangenheit
+1615l|support for an unmarried mother|Unterhalt für die unverheiratete Mutter
+1616|surname of a child whose parents share a name|Nachname des Kindes bei gemeinsamem Ehenamen
+1617|surname of a child whose parents have different names|Nachname des Kindes bei verschiedenen Namen
+1619|children must help at home|Kinder müssen im Haushalt helfen
+1626|parents' duty and right to care for a child|Sorgerecht der Eltern
+1626a|custody when parents are not married|Sorgerecht bei unverheirateten Eltern
+1628|parents disagree about the child, court decides|Eltern sind sich nicht einig, Gericht entscheidet
+1629|who speaks for the child|wer vertritt das Kind
+1631|children must not be hit|Kinder dürfen nicht geschlagen werden
+1632|who decides whom my child meets|wer bestimmt, mit wem mein Kind Kontakt hat
+1643|parents need court permission for the child's money|Eltern brauchen Genehmigung für Geschäfte des Kindes
+1666|child is in danger, court steps in|Kind ist in Gefahr, Gericht greift ein
+1671|sole custody after separation|alleiniges Sorgerecht nach Trennung
+1684|right to see my child|Umgangsrecht, mein Kind sehen
+1685|grandparents want to see the child|Großeltern wollen das Enkelkind sehen
+1686|news about my child from the other parent|Auskunft über das Kind vom anderen Elternteil
+1687|who decides what for a child after separation|wer entscheidet nach der Trennung im Alltag des Kindes
+1741|adopting a child|ein Kind adoptieren
+1743|how old adoptive parents must be|Mindestalter für Adoption
+1767|adopting an adult|einen Erwachsenen adoptieren
+1814|legal carer for an adult who cannot decide|rechtlicher Betreuer für Erwachsene
+1820|power of attorney for old age and illness|Vorsorgevollmacht
+1827|living will, medical wishes|Patientenverfügung
+1922|heirs take over everything, also debts|Erben übernehmen alles
+1924|children inherit first|Kinder erben zuerst
+1925|parents and siblings inherit|Eltern und Geschwister erben
+1931|what a husband or wife inherits|was Ehefrau oder Ehemann erbt
+1937|deciding in a will who inherits|im Testament bestimmen, wer erbt
+1938|cutting someone out of the will|jemanden enterben
+1939|leaving one thing to someone|jemandem etwas vermachen
+1942|heir automatically, but can refuse|automatisch Erbe, aber man kann ablehnen
+1944|how long I have to refuse an inheritance, six weeks|Erbe ausschlagen, sechs Wochen Frist
+1945|how to refuse an inheritance|wie man das Erbe ausschlägt
+1967|heirs pay the debts of the dead|Erben zahlen die Schulden des Toten
+1968|who pays for the funeral|wer zahlt die Beerdigung
+1975|limiting debts to what was inherited|Haftung auf das Erbe begrenzen
+2032|several heirs own everything together|mehrere Erben, Erbengemeinschaft
+2042|dividing the inheritance|Erbe aufteilen
+2057a|child cared for the parent, larger share|Kind hat Eltern gepflegt, mehr vom Erbe
+2064|making a will oneself|Testament selbst machen
+2197|executor of a will|Testamentsvollstrecker
+2229|from what age one can make a will, dementia|ab wann man ein Testament machen kann, Demenz
+2231|two ways to make a will|wie man ein Testament macht
+2247|handwritten will|Testament mit der Hand schreiben
+2248|where to keep a will|Testament aufbewahren lassen
+2253|changing or cancelling a will|Testament ändern oder widerrufen
+2259|I found a will, must I hand it in|Testament gefunden, muss ich es abgeben
+2265|will of a couple together|gemeinsames Testament von Ehepaaren
+2269|couple inherits from each other first, then children|Berliner Testament
+2303|disinherited child still gets a share|enterbtes Kind bekommt trotzdem den Pflichtteil
+2314|asking the heir what there was|Auskunft vom Erben über den Nachlass
+2325|parent gave everything away before death|vor dem Tod alles verschenkt
+2333|taking away the compulsory share|Pflichtteil entziehen
+2346|giving up my inheritance by contract|auf das Erbe verzichten
+2353|certificate of inheritance|Erbschein beantragen
+[AufenthG]
+2|what the words in the law mean: enough money to live, enough living space, German level|Begriffe: gesicherter Lebensunterhalt, genug Wohnraum, Deutschkenntnisse
+3|foreigners need a valid passport|Ausländer brauchen einen gültigen Pass
+4|who needs a visa or residence permit|wer ein Visum oder eine Aufenthaltserlaubnis braucht
+4a|am I allowed to work with my permit|darf ich mit meinem Aufenthaltstitel arbeiten
+5|general conditions for a permit: money, passport, visa|allgemeine Bedingungen für den Aufenthalt: Geld, Pass, Visum
+6|visa for a visit or a long stay|Visum für Besuch oder langen Aufenthalt
+7|temporary residence permit|befristete Aufenthaltserlaubnis
+8|extending my residence permit|Aufenthaltserlaubnis verlängern
+9|permanent residence, settlement permit after five years|unbefristet bleiben, Niederlassungserlaubnis nach fünf Jahren
+9a|permanent residence for the whole EU|Daueraufenthalt in der EU
+10|asylum seeker wants another permit|Asylbewerber möchte anderen Aufenthaltstitel
+11|entry ban after deportation|Einreisesperre nach Abschiebung
+12a|refugees must live in a certain place|Flüchtlinge müssen an einem Ort wohnen
+14|entering without permission|ohne Erlaubnis einreisen
+15|turned back at the border|an der Grenze zurückgewiesen
+16a|permit for an apprenticeship|Aufenthalt für eine Ausbildung, Lehre
+16b|student visa, working while studying|Studentenvisum, neben dem Studium arbeiten
+16d|getting a foreign qualification recognised, missing training|ausländischen Beruf anerkennen lassen, fehlende Kurse nachholen
+16e|internship for students from abroad|Praktikum für Studierende aus dem Ausland
+16f|visa for a language course or school|Visum für Sprachkurs oder Schule
+16g|apprenticeship instead of leaving the country|Ausbildung statt Ausreise
+17|looking for an apprenticeship or a place at university|Ausbildungsplatz oder Studienplatz suchen
+18|skilled workers from abroad, general rules|Fachkräfte aus dem Ausland, Grundregeln
+18a|work permit for people with vocational training|Arbeitserlaubnis mit Berufsausbildung
+18b|work permit for people with a degree|Arbeitserlaubnis mit Hochschulabschluss
+18c|permanent residence sooner for skilled workers and graduates|Fachkräfte dürfen früher für immer bleiben
+18d|permit for researchers|Aufenthalt für Forscher
+18g|EU Blue Card, salary and degree|Blaue Karte EU, Gehalt und Abschluss
+18h|short business trips with a Blue Card from another country|kurze Dienstreise mit Blauer Karte aus anderem Land
+18i|moving to Germany with a Blue Card from another country|mit Blauer Karte aus anderem Land nach Deutschland ziehen
+19|sent to Germany by my company|von der eigenen Firma nach Deutschland versetzt
+19c|other jobs, work without a recognised qualification|andere Jobs, Arbeit ohne anerkannten Abschluss
+19d|permit for tolerated people with a job|Aufenthalt für Geduldete mit Arbeit
+20|time to look for work after studies or training in Germany|Zeit für Jobsuche nach Studium oder Ausbildung in Deutschland
+20a|opportunity card for finding a job, how long and how much work|Chancenkarte zur Jobsuche
+20b|points for the opportunity card|Punkte für die Chancenkarte
+21|self-employed, freelance, founding a company as a foreigner|selbständig, freiberuflich, Firma gründen als Ausländer
+23a|hardship case|Härtefall
+24|protection for people fleeing a war|Schutz für Kriegsflüchtlinge
+25|permit for refugees and other humanitarian reasons|Aufenthalt für Flüchtlinge und aus humanitären Gründen
+25a|young people who are well integrated|gut integrierte Jugendliche bleiben
+25b|staying after many years of toleration|bleiben nach vielen Jahren Duldung
+26|how long refugee permits last, permanent for refugees|Dauer für Flüchtlinge, unbefristet für Flüchtlinge
+27|bringing the family, general rules|Familie nachholen, Grundregeln
+28|married to a German, parent of a German child|mit Deutschen verheiratet, Eltern eines deutschen Kindes
+29|bringing the family as a foreigner, space and money|Familie nachholen als Ausländer, Wohnung und Geld
+30|bringing husband or wife, language test|Ehepartner nachholen, Deutschtest
+31|staying after a divorce or separation|bleiben nach Scheidung oder Trennung
+32|bringing children to Germany|Kinder nachholen
+33|baby of foreign parents born in Germany gets a permit|Baby ausländischer Eltern bekommt Aufenthalt
+35|permanent residence for young people who grew up here|unbefristet für Jugendliche, die hier aufgewachsen sind
+36|bringing parents or other relatives|Eltern oder andere Verwandte nachholen
+36a|family of people with subsidiary protection|Familie von subsidiär Schutzberechtigten
+37|coming back to Germany after growing up here|Wiederkommen nach Jugend in Deutschland
+38|former Germans|ehemalige Deutsche
+38a|permanent resident of another EU country moves to Germany|Daueraufenthalt aus anderem EU-Land
+39|employment agency must agree to the job|Arbeitsagentur muss dem Job zustimmen
+40|when the employment agency says no|wann die Arbeitsagentur nein sagt
+43|what the integration course is|was der Integrationskurs ist
+44|who has a right to an integration course|wer ein Recht auf den Integrationskurs hat
+44a|who must go to an integration course|wer zum Integrationskurs muss
+45a|German courses for work|Berufssprachkurse
+48|showing passport and helping to get one|Pass vorzeigen und besorgen
+50|having to leave Germany|Deutschland verlassen müssen
+51|losing the permit by staying abroad for six months|Aufenthalt erlischt nach sechs Monaten im Ausland
+52|permit is taken away|Aufenthaltstitel wird entzogen
+53|expelled from Germany|aus Deutschland ausgewiesen
+54|crimes that lead to expulsion|Straftaten, die zur Ausweisung führen
+55|reasons to let someone stay|Gründe, jemanden bleiben zu lassen
+58|deportation|Abschiebung
+59|warning before deportation|Warnung vor der Abschiebung
+60|no deportation into danger|keine Abschiebung bei Gefahr im Heimatland
+60a|toleration, deportation is put off, illness|Duldung, Abschiebung ausgesetzt, Krankheit
+60c|toleration during an apprenticeship|Duldung während der Ausbildung
+60d|toleration because of a job|Duldung wegen Arbeit
+61|must stay in one district|darf den Bezirk nicht verlassen
+62|detention before deportation|Abschiebehaft
+66|who pays for a deportation|wer die Abschiebung bezahlt
+68|I promised to pay for a visitor or relative, declaration of commitment|Verpflichtungserklärung für Besuch oder Verwandte
+69|fees at the immigration office|Gebühren bei der Ausländerbehörde
+71|which office is responsible for foreigners|welche Behörde für Ausländer zuständig ist
+78|the residence permit card|die Karte mit dem Aufenthaltstitel
+81|applying for a permit, waiting for the decision, permit runs out meanwhile|Antrag gestellt, Aufenthalt läuft ab, Fiktionsbescheinigung
+81a|fast procedure for skilled workers through the employer|schnelles Verfahren für Fachkräfte über den Arbeitgeber
+82|which papers I must bring, turning up in person|welche Unterlagen ich bringen muss, persönlich erscheinen
+84|does an objection stop the decision|hilft ein Widerspruch gegen die Ausländerbehörde
+95|punishment for living here without a permit|Strafe für Aufenthalt ohne Erlaubnis
+96|smuggling people|Schleuser
+98|fines for foreigners and employers|Bußgelder für Ausländer und Arbeitgeber
+104c|residence for people tolerated for five years|Chancen-Aufenthaltsrecht
+[AufenthV]
+4|travel papers for foreigners who cannot get a passport|Reisepapiere für Ausländer ohne Pass
+5|when I can get a travel document instead of a passport|Reiseausweis für Ausländer statt Pass
+12|card for people who live across the border|Grenzgängerkarte
+15|staying up to 90 days without a visa|bis 90 Tage ohne Visum
+17|no work during a visa-free stay|visumfrei heißt nicht arbeiten
+26|changing planes at a German airport|Umsteigen am deutschen Flughafen
+31|immigration office must agree to a visa|Ausländerbehörde muss dem Visum zustimmen
+39|getting a permit in Germany without going home for a visa|Aufenthaltstitel in Deutschland beantragen, ohne auszureisen
+40|staying longer than a visa-free visit|visumfreien Besuch verlängern
+41|citizens of the USA, Japan, Canada, Australia and others may enter without a visa|USA, Japan, Kanada, Australien und andere ohne Visum einreisen
+44|cost of permanent residence|Kosten der Niederlassungserlaubnis
+45|cost of a residence permit or Blue Card|Kosten von Aufenthaltserlaubnis oder Blauer Karte
+45c|cost of a new card after a new passport or loss|Kosten für neue Karte nach neuem Pass oder Verlust
+46|cost of a visa|Kosten für ein Visum
+52|who pays no fee or less|wer keine oder weniger Gebühren zahlt
+55|replacement paper for foreigners without passport|Ersatzausweis ohne Pass
+56|lost passport must be reported, applying for a new passport in time|verlorenen Pass melden, rechtzeitig neuen Pass beantragen
+60|photo for the permit|Foto für den Aufenthaltstitel
+[BeschV]
+2|agreements with other countries, for example for nurses|Absprachen mit anderen Ländern, zum Beispiel für Pflege
+2a|working while my qualification is being recognised|arbeiten, während der Beruf anerkannt wird
+3|managers and specialists|Führungskräfte und Spezialisten
+6|work with experience but without a German-recognised degree, IT workers|Arbeit mit Berufserfahrung ohne anerkannten Abschluss, IT
+8|working during training or recognition|Arbeit während Ausbildung oder Anerkennung
+9|free access to work after years in Germany|nach Jahren in Deutschland jede Arbeit erlaubt
+11|language teachers and speciality cooks|Sprachlehrer und Spezialitätenköche
+12|au pair, age limit and duration|Au-pair, Alter und Dauer
+15|internships without approval|Praktikum ohne Zustimmung
+15a|seasonal work in farming, hotels and restaurants|Saisonarbeit in Landwirtschaft, Hotel und Gaststätte
+15c|household help for people who need care|Haushaltshilfe für Pflegebedürftige
+15d|short-term jobs under a quota|kurze Beschäftigung mit Kontingent
+16|business travellers|Geschäftsreisen
+22|artists, sportspeople and models|Künstler, Sportler und Models
+22a|care assistants|Pflegehelfer
+24a|lorry and bus drivers|Lkw- und Busfahrer
+26|workers from the western Balkans, USA, Japan and other countries|Arbeit für Menschen vom Westbalkan, aus USA, Japan und anderen Ländern
+27|living abroad and working in Germany|im Ausland wohnen, in Deutschland arbeiten
+31|refugees may work|Flüchtlinge dürfen arbeiten
+32|asylum seekers and tolerated people, when may they work|Asylbewerber und Geduldete, ab wann arbeiten
+34|limits of the work permit to one employer|Arbeitserlaubnis nur für einen Arbeitgeber
+36|how fast the employment agency must decide|wie schnell die Arbeitsagentur entscheiden muss
+[FreizügG/EU]
+2|EU citizens may live and work in Germany without a visa|EU-Bürger dürfen ohne Visum hier leben und arbeiten
+2a|visa for family members of EU citizens|Visum für Familie von EU-Bürgern
+3|family of EU citizens|Familie von EU-Bürgern, auch aus Drittstaaten
+3a|unmarried partner or relatives of EU citizens|unverheiratete Partner und Verwandte von EU-Bürgern
+4|EU citizens without a job, students and pensioners|EU-Bürger ohne Arbeit, Studierende, Rentner
+4a|EU citizens stay for good after five years|EU-Bürger bleiben nach fünf Jahren dauerhaft
+5|residence card for family of EU citizens|Aufenthaltskarte für Familie von EU-Bürgern
+6|EU citizen loses the right to stay|EU-Bürger verliert das Aufenthaltsrecht
+8|EU citizens must have an identity card|EU-Bürger brauchen einen Ausweis
+16|British people after Brexit|Briten nach dem Brexit
+[StAG]
+3|ways to become German|Wege zur deutschen Staatsangehörigkeit
+4|German by birth, child of foreign parents born here|deutsch durch Geburt, Kind ausländischer Eltern
+6|adopted child becomes German|adoptiertes Kind wird deutsch
+8|naturalisation as an exception|Einbürgerung nach Ermessen
+9|naturalisation of husbands and wives of Germans|Einbürgerung von Ehepartnern Deutscher
+10|naturalisation: years, money, language, test, several passports|Einbürgerung: wie viele Jahre, Geld, Sprache, Einbürgerungstest
+11|who cannot become German, extremists|wer nicht eingebürgert wird, Extremisten
+12a|do small convictions matter for naturalisation|kleine Vorstrafen bei der Einbürgerung
+12b|stays abroad and the years for naturalisation|Auslandsaufenthalt und Jahre für die Einbürgerung
+16|I am German once I am handed the certificate|deutsch mit Übergabe der Urkunde
+17|losing German citizenship|deutsche Staatsangehörigkeit verlieren
+26|giving up German citizenship|deutsche Staatsangehörigkeit abgeben
+30|official proof that I am German|Nachweis, dass ich Deutscher bin
+35|naturalisation is taken back because of false information|Einbürgerung wird wegen falscher Angaben zurückgenommen
+38|what naturalisation costs|was die Einbürgerung kostet
+42|punishment for lying in a naturalisation application|Strafe für falsche Angaben bei der Einbürgerung
+[IntV]
+4|who may take part in an integration course|wer am Integrationskurs teilnehmen darf
+4a|travel costs and childcare for the course|Fahrtkosten und Kinderbetreuung beim Kurs
+5|asking for a place in an integration course|Platz im Integrationskurs beantragen
+7|signing up for a course|zum Integrationskurs anmelden
+9|what participants pay for the integration course|was Teilnehmer für den Integrationskurs zahlen
+10|how many hours the integration course has|wie viele Stunden der Integrationskurs hat
+12|orientation course about law, history and culture|Orientierungskurs über Recht, Geschichte und Kultur
+13|special courses for young people, parents and people who cannot read|Kurse für Jugendliche, Eltern und Menschen, die nicht lesen können
+14|missing lessons|Fehlzeiten im Kurs
+17|final test and certificate|Abschlusstest und Zertifikat
+[BMG]
+10|what the registration office knows about me|was das Einwohnermeldeamt über mich weiß
+12|correcting wrong data|falsche Daten berichtigen
+17|registering an address within two weeks after moving, moving abroad|Umzug anmelden, Frist zwei Wochen, ins Ausland abmelden
+18|proof of address|Meldebescheinigung
+19|landlord's confirmation that I moved in|Wohnungsgeberbestätigung
+20|what counts as a flat|was als Wohnung zählt
+21|second home, main and secondary residence|Zweitwohnung, Haupt- und Nebenwohnung
+22|which home is the main one for families|welche Wohnung bei Familien Hauptwohnung ist
+23|how to register, form and identity papers|wie man sich anmeldet, Formular und Ausweis
+23a|registering online|online ummelden
+27|when I need not register, short stays and visits|wann man sich nicht anmelden muss, kurzer Besuch
+29|registration form in a hotel|Meldeschein im Hotel
+42|data given to churches|Daten an Kirchen
+44|someone asks for my address|Adresse von jemandem erfragen
+45|more information about a person|mehr Auskunft über eine Person
+50|data for parties, newspapers and birthdays, objecting|Daten an Parteien und Presse, Widerspruch
+51|blocking my address because of danger|Adresse sperren lassen bei Gefahr, Auskunftssperre
+54|fines for registering late or falsely|Bußgeld bei verspäteter oder falscher Anmeldung
+[BetrKV]
+1|what running costs are and what they are not, repairs|was Betriebskosten sind, Reparaturen nicht
+2|list of running costs tenants may have to pay: water, lift, rubbish, caretaker, insurance|Liste der Nebenkosten: Wasser, Aufzug, Müll, Hausmeister, Versicherung
+[HeizkostenV]
+4|owner must measure heat use|Eigentümer muss Wärmeverbrauch messen
+5|meters that can be read remotely|fernablesbare Zähler
+6|heating bill must depend on use|Heizkosten nach Verbrauch abrechnen
+6a|monthly information about my heating use|monatliche Info über Heizverbrauch
+7|splitting heating costs by use and by size of the flat|Heizkosten nach Verbrauch und Wohnfläche teilen
+8|splitting the cost of hot water|Warmwasserkosten teilen
+9a|meter broken or could not be read|Zähler kaputt oder nicht abgelesen
+9b|moving out in the middle of the year, heating bill|Auszug mitten im Jahr und Heizkosten
+11|exceptions, for example very efficient houses|Ausnahmen, zum Beispiel Passivhaus
+12|paying 15 percent less when heating is not billed by use|15 Prozent kürzen ohne Abrechnung nach Verbrauch
+[WoVermRG]
+1|who counts as an agent for flats|wer Wohnungsvermittler ist
+2|fee for a rental agent, who ordered pays|wer den Makler für die Mietwohnung bezahlt, Bestellerprinzip
+3|highest fee for a rental agent, two months' rent|höchste Provision, zwei Monatsmieten
+4a|paying the previous tenant to leave, furniture too expensive|Ablöse für Möbel, Geld an Vormieter
+5|getting an unlawful agent's fee back|Provision zurückfordern
+6|adverts for flats need the landlord's order|Wohnungsanzeigen nur mit Auftrag
+8|fine for agents|Bußgeld für Makler
+[WoGG]
+1|money from the state towards the rent|Wohngeld, Zuschuss zur Miete
+3|who can get housing benefit|wer Wohngeld bekommen kann
+4|what the amount of housing benefit depends on|wovon das Wohngeld abhängt
+5|who belongs to the household|wer zum Haushalt gehört
+7|no housing benefit with other benefits|kein Wohngeld bei anderen Leistungen wie Bürgergeld
+12|highest rent that counts|höchste Miete, die zählt
+14|which income counts|welches Einkommen zählt
+17|allowances for disabled people and single parents|Freibeträge für Behinderte und Alleinerziehende
+19|how housing benefit is calculated|wie Wohngeld berechnet wird
+20|students and housing benefit|Studierende und Wohngeld
+21|too much wealth for housing benefit|zu viel Vermögen für Wohngeld
+22|applying for housing benefit|Wohngeld beantragen
+25|for how long and from when it is paid|ab wann und wie lange Wohngeld gezahlt wird
+27|income or rent changes|Einkommen oder Miete ändert sich
+[KSchG]
+1|dismissal needs a good reason after six months|Kündigung braucht nach sechs Monaten einen Grund
+1a|severance pay when a job is cut, half a month's pay per year|Abfindung bei betriebsbedingter Kündigung
+2|dismissal with an offer of a different contract|Änderungskündigung
+4|suing against a dismissal within three weeks|Klage gegen Kündigung innerhalb von drei Wochen
+5|too late for the lawsuit because of illness or holiday|Klagefrist verpasst wegen Krankheit oder Urlaub
+7|dismissal counts if nobody sues|Kündigung gilt, wenn niemand klagt
+9|court ends the job with severance pay|Gericht beendet Arbeit gegen Abfindung
+10|how high severance pay can be|Höhe der Abfindung
+11|pay after winning in court|Lohn nach gewonnenem Prozess
+12|found a new job during the lawsuit|neuer Job während des Prozesses
+15|works council members cannot be dismissed|Betriebsrat ist vor Kündigung geschützt
+17|mass layoffs must be reported|Massenentlassung melden
+23|small businesses with ten or fewer workers|Kleinbetrieb mit höchstens zehn Leuten
+[ArbZG]
+2|what counts as working time and night work|was Arbeitszeit und Nachtarbeit ist
+3|most hours per day, eight or ten|höchstens acht oder zehn Stunden am Tag
+4|breaks during work|Pausen bei der Arbeit
+5|eleven hours of rest between two shifts|elf Stunden Ruhe zwischen zwei Schichten
+6|night and shift work, extra money or days off|Nachtarbeit und Schicht, Zuschlag oder freie Tage
+7|collective agreements may differ, on-call duty|Ausnahmen im Tarifvertrag, Bereitschaft
+9|no work on Sundays and public holidays|keine Arbeit an Sonntagen und Feiertagen
+10|jobs that may work on Sundays: hospitals, restaurants|Berufe mit Sonntagsarbeit: Krankenhaus, Gaststätte
+11|free Sundays and a day off instead|freie Sonntage und Ersatzruhetag
+14|emergencies at work|Notfälle im Betrieb
+16|writing down overtime|Überstunden aufschreiben
+22|fine for employers who make people work too long|Bußgeld für zu lange Arbeitszeit
+[BUrlG]
+1|every worker gets paid holiday|jeder Arbeitnehmer bekommt bezahlten Urlaub
+2|also part-time, mini-jobs and trainees|auch Teilzeit, Minijob und Azubis
+3|smallest number of holiday days a year|Mindesturlaub, wie viele Urlaubstage
+4|full holiday after six months in a job|voller Urlaub nach sechs Monaten
+5|holiday when starting or leaving during the year|Urlaub bei Start oder Ende mitten im Jahr
+6|holiday already taken at the old employer|Urlaub schon beim alten Arbeitgeber genommen
+7|when to take holiday, carrying it over, money for days not taken|Urlaub festlegen, ins nächste Jahr mitnehmen, auszahlen
+8|no other job during holiday|kein anderer Job im Urlaub
+9|ill during the holiday|krank im Urlaub
+11|holiday pay|Geld im Urlaub, Urlaubsentgelt
+13|contract with less holiday|weniger Urlaub im Vertrag
+[EntgFG]
+2|pay on public holidays|Lohn an Feiertagen
+3|sick pay from the employer for six weeks, first four weeks of a job|Lohn bei Krankheit sechs Wochen, erste vier Wochen im Job
+4|how much sick pay|wie viel Lohn bei Krankheit
+4a|less bonus because of sick days|weniger Bonus wegen Krankheit
+5|calling in sick, doctor's certificate|krankmelden, Krankschreibung, Attest
+7|employer refuses sick pay|Arbeitgeber verweigert Lohn bei Krankheit
+8|dismissed because of illness|wegen Krankheit gekündigt, Lohn
+9|stay at a health clinic|Kur und Reha
+[MuSchG]
+1|who is protected as a mother, also students and trainees|wer Mutterschutz hat, auch Studentinnen und Azubis
+3|time off before and after the birth, six and eight weeks|Mutterschutz, sechs Wochen vor und acht nach der Geburt
+4|no overtime when pregnant|keine Überstunden in der Schwangerschaft
+5|no night work when pregnant|keine Nachtarbeit in der Schwangerschaft
+6|no Sunday work when pregnant|keine Sonntagsarbeit in der Schwangerschaft
+7|time off for check-ups and breastfeeding|frei für Untersuchungen und zum Stillen
+9|safe work for pregnant women, resting|sichere Arbeit für Schwangere, Ausruhen
+11|dangerous jobs when pregnant, heavy lifting|gefährliche Arbeit für Schwangere, schweres Heben
+12|dangerous jobs while breastfeeding|gefährliche Arbeit in der Stillzeit
+15|telling the boss that I am pregnant|dem Chef sagen, dass ich schwanger bin
+16|doctor forbids work during pregnancy|Arzt verbietet Arbeit in der Schwangerschaft, Beschäftigungsverbot
+17|no dismissal during pregnancy and after birth or miscarriage|keine Kündigung in der Schwangerschaft und nach der Geburt
+18|pay when a pregnant woman may not work|Lohn bei Beschäftigungsverbot
+19|maternity money from the health insurance|Mutterschaftsgeld
+20|employer tops up maternity money|Zuschuss vom Arbeitgeber zum Mutterschaftsgeld
+24|holiday during maternity leave|Urlaub im Mutterschutz
+25|getting the old job back after maternity leave|nach dem Mutterschutz auf den alten Arbeitsplatz
+[BEEG]
+1|who gets parental allowance|wer Elterngeld bekommt
+2|how much parental allowance, 300 to 1800 euros|wie viel Elterngeld
+2a|more money for siblings and twins|mehr Elterngeld bei Geschwistern und Zwillingen
+2b|which months of income count|welche Monate für das Elterngeld zählen
+4|for how many months parental allowance is paid|wie viele Monate Elterngeld
+4b|bonus when both parents work part-time|Partnerschaftsbonus
+4c|single parents|Alleinerziehende und Elterngeld
+7|applying for parental allowance|Elterngeld beantragen
+15|parental leave of up to three years, working part-time|Elternzeit bis drei Jahre, Teilzeit in der Elternzeit
+16|telling the employer about parental leave, deadlines|Elternzeit anmelden, Fristen
+17|holiday during parental leave|Urlaub und Elternzeit
+18|no dismissal during parental leave|keine Kündigung in der Elternzeit
+19|quitting at the end of parental leave|zum Ende der Elternzeit kündigen
+21|temporary replacement for a parent|Vertretung in der Elternzeit
+[MiLoG]
+1|everyone has a right to the minimum wage|Recht auf Mindestlohn
+2|when the minimum wage must be paid, overtime accounts|wann Mindestlohn gezahlt werden muss
+3|contract with less than the minimum wage|weniger als Mindestlohn im Vertrag
+17|employer must write down hours|Arbeitgeber muss Stunden aufschreiben
+20|foreign companies must pay it too|auch ausländische Firmen zahlen Mindestlohn
+21|fine for paying too little|Strafe für zu wenig Lohn
+22|who gets no minimum wage: some interns, under 18, long-term unemployed|wer keinen Mindestlohn bekommt: Praktikum, unter 18, Langzeitarbeitslose
+[MiLoV5]
+1|amount of the minimum wage per hour in 2026 and 2027|Höhe des Mindestlohns pro Stunde 2026 und 2027
+[TzBfG]
+4|part-time and temporary workers must be treated the same|Teilzeit und Befristete gleich behandeln
+8|working fewer hours for good|Arbeitszeit dauerhaft verringern, Teilzeit
+9|going back to more hours|wieder mehr Stunden arbeiten
+9a|part-time for a limited time, then back to full-time|Brückenteilzeit, befristet weniger arbeiten
+11|dismissal because I refuse part-time or full-time|Kündigung, weil ich Teilzeit ablehne
+12|work on call, how many days' notice|Arbeit auf Abruf, wie viele Tage vorher
+14|temporary contract, how long and how often without a reason|befristeter Vertrag, wie lange und wie oft ohne Grund
+15|when a temporary contract ends, quitting early|Ende des befristeten Vertrags, vorher kündigen
+16|temporary contract is not valid|Befristung ist ungültig
+17|suing for a permanent job|auf unbefristete Stelle klagen
+[NachwG]
+2|employer must put the working conditions in writing|Arbeitgeber muss Arbeitsbedingungen schriftlich geben
+3|changes to working conditions in writing|Änderungen schriftlich
+4|fine when there is nothing in writing|Bußgeld ohne schriftlichen Nachweis
+[AGG]
+1|discrimination because of origin, sex, religion, disability, age or sexuality|Diskriminierung wegen Herkunft, Geschlecht, Religion, Behinderung, Alter oder Sexualität
+3|what discrimination and harassment are|was Diskriminierung und Belästigung ist
+7|no discrimination at work|keine Diskriminierung bei der Arbeit
+8|when a job may ask for a certain sex or origin|wann ein Job Unterschiede machen darf
+10|when age limits are allowed|wann Altersgrenzen erlaubt sind
+11|job adverts must be neutral|Stellenanzeigen müssen neutral sein
+12|employer must protect staff from harassment|Arbeitgeber muss vor Belästigung schützen
+13|complaining at work|sich im Betrieb beschweren
+15|money for discrimination, two-month deadline|Entschädigung bei Diskriminierung, Frist zwei Monate
+16|no punishment for complaining|keine Strafe für Beschwerden
+19|refused a flat, a club or a service because of origin|Wohnung, Disco oder Service wegen Herkunft verweigert
+21|what I can demand after discrimination by a landlord or shop|Ansprüche gegen Vermieter oder Geschäft
+22|who must prove discrimination|wer Diskriminierung beweisen muss
+27|where to get help against discrimination|Hilfe bei Diskriminierung, Antidiskriminierungsstelle
+[JArbSchG]
+2|who is a child and who a young person|wer Kind und wer Jugendlicher ist
+4|what counts as working time for young people|was als Arbeitszeit bei Jugendlichen zählt
+5|child labour is forbidden, exceptions from 13, holiday jobs from 15|Kinderarbeit verboten, Ausnahmen ab 13, Ferienjob ab 15
+7|children who have finished school|Kinder nach der Schulpflicht
+8|hours per day and week for under-18s|Stunden pro Tag und Woche unter 18
+9|time off for vocational school|frei für die Berufsschule
+11|breaks for young people|Pausen für Jugendliche
+13|rest between two days|Freizeit zwischen zwei Arbeitstagen
+14|no work at night for under-18s|keine Nachtarbeit unter 18
+15|five days a week|fünf Tage pro Woche
+16|no Saturday work|keine Samstagsarbeit
+17|no Sunday work|keine Sonntagsarbeit
+19|holiday for young workers|Urlaub für Jugendliche
+22|dangerous work for young people|gefährliche Arbeit für Jugendliche
+31|alcohol, tobacco and hitting young workers|Alkohol, Tabak und Schläge
+32|medical check before the first job|Arztuntersuchung vor dem ersten Job
+[PflegeZG]
+2|up to ten days off to organise care for a relative|bis zehn Tage frei, um Pflege zu organisieren
+3|unpaid leave to care for a relative|Angehörige pflegen, unbezahlt frei
+4|how long care leave lasts, six months|wie lange die Pflegezeit dauert
+5|no dismissal during care leave|keine Kündigung in der Pflegezeit
+7|who counts as a close relative|wer naher Angehöriger ist
+[BBiG]
+7a|part-time apprenticeship|Ausbildung in Teilzeit
+8|shorter or longer apprenticeship|Ausbildung verkürzen oder verlängern
+10|apprenticeship contract|Ausbildungsvertrag
+11|what must be in an apprenticeship contract|was im Ausbildungsvertrag stehen muss
+12|forbidden terms in an apprenticeship contract|verbotene Klauseln im Ausbildungsvertrag
+13|duties of apprentices|Pflichten von Azubis
+14|duties of the training company, free tools, no unrelated chores|Pflichten des Betriebs, Werkzeug kostenlos, keine fremden Arbeiten
+15|time off for school and exams|frei für Berufsschule und Prüfung
+16|certificate at the end of an apprenticeship|Zeugnis nach der Ausbildung
+17|minimum pay for apprentices|Mindestvergütung für Azubis
+19|apprentice is ill|Azubi ist krank
+20|trial period of an apprenticeship|Probezeit in der Ausbildung
+21|end of an apprenticeship, failed exam|Ende der Ausbildung, Prüfung nicht bestanden
+22|quitting or dismissal in an apprenticeship|Ausbildung kündigen oder abbrechen
+24|working on after the apprenticeship|nach der Ausbildung weiterarbeiten
+37|final exam, how often can I repeat it|Abschlussprüfung wiederholen
+45|taking the exam early or without an apprenticeship|Prüfung früher oder ohne Ausbildung machen
+50a|foreign vocational qualification|ausländischer Berufsabschluss
+[BAföG]
+1|right to money for education|Recht auf Geld für die Ausbildung
+2|which schools and universities count|welche Schulen und Hochschulen zählen
+5|student support for studying abroad|BAföG im Ausland
+7|second degree, changing subject|zweites Studium, Fachwechsel
+8|which foreigners get student support|welche Ausländer BAföG bekommen
+9|proof of good progress|Leistungsnachweis
+10|age limit for student support|Altersgrenze beim BAföG
+11|does my parents' income count|zählt das Einkommen der Eltern
+12|how much pupils get|wie viel Schüler bekommen
+13|how much students get each month|wie viel Studierende im Monat bekommen
+13a|extra for health insurance|Zuschlag für Krankenversicherung
+14b|extra for students with children|Zuschlag für Studierende mit Kind
+15|how long support lasts, longer because of illness or child|wie lange BAföG gezahlt wird
+15a|standard period of study|Regelstudienzeit
+17|half grant, half loan|halb geschenkt, halb Darlehen
+18|paying back the student loan|BAföG zurückzahlen
+18a|earning too little to pay back|zu wenig Einkommen für die Rückzahlung
+20|must pay back money I should not have had|zu viel BAföG zurückzahlen
+21|which income counts|welches Einkommen zählt
+23|how much students may earn from a side job|wie viel man neben BAföG verdienen darf
+25|allowances for the parents' income|Freibeträge für Eltern
+29|how much savings I may have|wie viel Erspartes man haben darf
+36|parents refuse to pay|Eltern wollen nicht zahlen
+46|applying for student support|BAföG beantragen
+[BKGG]
+1|who gets child benefit under this law|wer Kindergeld bekommt
+2|which children count, up to 18 or 25|für welche Kinder, bis 18 oder 25
+5|from when child benefit is paid|ab wann Kindergeld gezahlt wird
+6|how much child benefit|wie hoch das Kindergeld ist
+6a|extra money for families with a low income|Kinderzuschlag für Familien mit wenig Einkommen
+6b|money for school trips, lunch and sports club|Geld für Schulausflug, Mittagessen und Verein
+9|applying for child benefit|Kindergeld beantragen
+[GewO]
+1|everyone may start a business|jeder darf ein Gewerbe anfangen
+6|which jobs are not a trade: doctors, lawyers, artists|für wen die Gewerbeordnung nicht gilt
+14|registering a business, opening, moving or closing a shop|Gewerbe anmelden, ummelden, abmelden
+15|confirmation of registration, working without a licence|Gewerbeschein, Betrieb ohne Erlaubnis
+33c|gaming machines|Spielautomaten
+33i|gambling halls|Spielhalle eröffnen
+34|pawnshop|Pfandleihhaus
+34a|security guards|Sicherheitsdienst, Türsteher
+34b|auctioneers|Versteigerer
+34c|licence for estate agents and property managers|Erlaubnis für Immobilienmakler und Hausverwalter
+34d|insurance agents|Versicherungsvermittler
+34f|selling investments|Finanzanlagen vermitteln
+35|business is forbidden because of unpaid taxes or dishonesty|Gewerbe wird verboten wegen Steuerschulden oder Unzuverlässigkeit
+38|second-hand dealers, detectives and travel agencies are watched|Gebrauchtwarenhandel, Detektei und Reisebüro werden überwacht
+55|selling at the door or while travelling, permit card|Verkauf an der Haustür oder unterwegs, Reisegewerbekarte
+55a|travelling sales without a permit|Reisegewerbe ohne Karte
+56|things that must not be sold while travelling|was man unterwegs nicht verkaufen darf
+67|weekly market|Wochenmarkt
+68|flea market, Christmas market and fair|Flohmarkt, Weihnachtsmarkt und Jahrmarkt
+70|right to a stall at a market|Standplatz auf einem Markt
+105|free choice of the work contract|Arbeitsvertrag frei vereinbaren
+106|what the boss may order: place, time and kind of work|was der Chef anweisen darf: Ort, Zeit und Art der Arbeit
+107|wages in euros, tips, goods instead of money|Lohn in Euro, Trinkgeld, Waren statt Geld
+108|pay slip|Lohnabrechnung, Gehaltszettel
+109|reference from an employer|Arbeitszeugnis
+110|ban on working for a competitor|Wettbewerbsverbot
+111|employer pays for compulsory training|Arbeitgeber zahlt Pflichtschulung
+144|fine for running a business without a licence|Bußgeld für Gewerbe ohne Erlaubnis
+146|fine for not registering a business|Bußgeld für fehlende Gewerbeanmeldung
+150|getting an extract from the trade register|Auszug aus dem Gewerbezentralregister
+[HwO]
+1|who may run a craft business, entry in the register|wer einen Handwerksbetrieb führen darf, Handwerksrolle
+2|craft as a side business|Handwerk im Nebenbetrieb
+7|master craftsman certificate and other ways into the register|Meisterbrief und andere Wege in die Handwerksrolle
+7b|experienced journeymen without a master's certificate|erfahrene Gesellen ohne Meister, Altgesellenregelung
+8|exception from the master's certificate|Ausnahme von der Meisterpflicht
+9|craftsmen from other EU countries|Handwerker aus anderen EU-Ländern
+16|telling the chamber and the trade office|Handwerkskammer und Gewerbeamt informieren
+18|crafts without a master's certificate|Handwerk ohne Meisterpflicht
+31|journeyman's examination|Gesellenprüfung
+45|master's examination|Meisterprüfung
+49|who may take the master's examination|wer zur Meisterprüfung darf
+51|who may call themselves master|wer sich Meister nennen darf
+90|chamber of crafts, who is a member|Handwerkskammer, wer Mitglied ist
+113|fees for the chamber of crafts|Beiträge zur Handwerkskammer
+117|fine for working in a craft without registration|Bußgeld für Handwerk ohne Eintrag
+[PAngV]
+1|prices must be clear and easy to read|Preise müssen klar und gut lesbar sein
+3|full price including tax|Gesamtpreis mit Steuer
+4|price per kilo or litre|Preis pro Kilo oder Liter, Grundpreis
+6|delivery costs in online shops|Versandkosten im Online-Shop
+7|deposit on bottles|Pfand auf Flaschen
+9|when no price per kilo is needed for reduced goods|Rabatt wegen Verderb, Aktionen
+10|price tags in shops and windows|Preisschilder im Laden und Schaufenster
+11|discounts: lowest price of the last 30 days|Rabatt: niedrigster Preis der letzten 30 Tage
+12|price list for hairdressers and other services|Preisliste beim Friseur und anderen Diensten
+13|menu with prices in restaurants, hotel prices|Speisekarte mit Preisen, Hotelpreise
+14|price of electricity, gas and charging a car|Preis für Strom, Gas und Laden von E-Autos
+15|prices at petrol stations and car parks|Preise an Tankstelle und Parkplatz
+16|interest rate for loans, effective annual rate|effektiver Jahreszins
+20|fine for wrong prices|Bußgeld für falsche Preise
+[UWG]
+3|unfair business tricks|unfaire Geschäftspraktiken
+4|copying or bad-mouthing a competitor|Konkurrenten nachahmen oder schlechtmachen
+4a|pressure on customers|Kunden unter Druck setzen
+5|misleading advertising, false claims, green claims|irreführende Werbung, falsche Umweltversprechen
+5a|hiding important information, paid posts by influencers|Wichtiges verschweigen, Schleichwerbung von Influencern
+5b|what adverts must say, fake reviews|was Werbung sagen muss, gefälschte Bewertungen
+6|comparing with a competitor in adverts|vergleichende Werbung
+7|unwanted calls, e-mails and letterbox adverts|unerwünschte Anrufe, Werbemails und Werbung im Briefkasten
+7a|proof that I agreed to advertising calls|Nachweis der Zustimmung zu Werbeanrufen
+8|making a competitor stop|Unterlassung von unfairer Werbung
+9|compensation for unfair advertising|Schadensersatz wegen unfairer Werbung
+13|warning letter from a lawyer to a business|Abmahnung
+16|pyramid schemes and criminal advertising|Schneeballsystem und strafbare Werbung
+20|fine for advertising calls|Bußgeld für Werbeanrufe

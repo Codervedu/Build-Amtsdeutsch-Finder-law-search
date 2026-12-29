@@ -1,0 +1,76 @@
+# right sections | English | German          "-" means: these 32 laws do not answer it
+BGB 573c | How much notice do I have to give when I want to move out of my flat? | Wie lange vorher muss ich Bescheid sagen, wenn ich aus meiner Wohnung ausziehen will?
+BGB 551 | How big can the deposit be that my landlord asks for? | Wie viel Kaution darf mein Vermieter höchstens verlangen?
+BGB 536 | The heating has been broken for two weeks. Can I pay less rent? | Die Heizung ist seit zwei Wochen kaputt. Darf ich weniger Miete zahlen?
+BGB 556 | My landlord sent the bill for the running costs two years late. Do I still have to pay? | Mein Vermieter schickt die Nebenkostenabrechnung zwei Jahre zu spät. Muss ich noch nachzahlen?
+BGB 558; BGB 557 | By how much can my landlord put up the rent? | Um wie viel darf mein Vermieter die Miete hochsetzen?
+BGB 553; BGB 540 | May I rent out one room of my flat to a flatmate? | Darf ich ein Zimmer in meiner Wohnung an einen Mitbewohner weitergeben?
+BGB 573 | Can the landlord throw me out because his daughter wants to live here? | Kann der Vermieter mich rauswerfen, weil seine Tochter hier wohnen will?
+BGB 566 | The house was sold. Is my rental contract still good with the new owner? | Das Haus wurde verkauft. Gilt mein Mietvertrag beim neuen Eigentümer weiter?
+WoVermRG 2 | Who pays the estate agent when I rent a flat? | Wer bezahlt den Makler, wenn ich eine Wohnung miete?
+BMG 17 | How many days do I have to register my new address after moving? | Wie viele Tage habe ich Zeit, mich nach dem Umzug im Bürgeramt anzumelden?
+BMG 19 | My landlord refuses to give me the paper that says I moved in. Does he have to? | Mein Vermieter will mir den Zettel für das Einwohnermeldeamt nicht unterschreiben. Muss er das?
+BetrKV 2 | Which costs can be put on the tenants, for example the caretaker, the lift or rubbish collection? | Welche Kosten dürfen auf die Mieter umgelegt werden, zum Beispiel Hausmeister, Aufzug oder Müllabfuhr?
+HeizkostenV 7 | What share of the heating bill depends on how much I actually used? | Welcher Anteil der Heizkosten hängt davon ab, wie viel ich wirklich verbraucht habe?
+WoGG 3; WoGG 1 | I earn little. Can I get money from the state towards my rent? | Ich verdiene wenig. Bekomme ich vom Staat einen Zuschuss zur Miete?
+AufenthG 16b | How many days a year may international students work next to their studies? | Wie viele Tage im Jahr dürfen ausländische Studierende neben dem Studium arbeiten?
+AufenthG 20 | I finished my degree in Germany. How long may I stay to look for a job? | Ich habe mein Studium in Deutschland abgeschlossen. Wie lange darf ich bleiben, um Arbeit zu suchen?
+AufenthG 18g | What do I need for an EU Blue Card? | Was brauche ich für eine Blaue Karte?
+AufenthG 9; AufenthG 18c | When can I get a permanent residence permit? | Wann bekomme ich eine unbefristete Aufenthaltserlaubnis?
+AufenthG 81 | My residence permit runs out before my appointment at the immigration office. Am I still legal here? | Mein Aufenthaltstitel läuft vor dem Termin bei der Ausländerbehörde ab. Bin ich dann noch legal hier?
+AufenthG 51 | How long can I leave Germany before I lose my residence permit? | Wie lange kann ich Deutschland verlassen, ohne meinen Aufenthaltstitel zu verlieren?
+AufenthG 30 | Can my wife come to live with me in Germany, and does she need to speak German? | Kann meine Frau zu mir nach Deutschland ziehen und muss sie Deutsch können?
+AufenthG 20a; AufenthG 20b | What is the card for coming to Germany to look for work with points? | Wie funktioniert die Karte mit den Punkten, um in Deutschland Arbeit zu suchen?
+AufenthG 21 | I have a visa for work. Can I start my own business or freelance as a foreigner? | Kann ich als Ausländer eine Aufenthaltserlaubnis bekommen, um freiberuflich zu arbeiten oder eine Firma zu gründen?
+StAG 10 | After how many years can I become a German citizen? | Nach wie vielen Jahren kann ich den deutschen Pass bekommen?
+StAG 4 | Is my baby German if it is born here but both parents are foreigners? | Ist mein Baby deutsch, wenn es hier geboren wird, aber beide Eltern Ausländer sind?
+FreizügG/EU 2 | I am Italian. Do I need a visa to live and work in Germany? | Ich bin Italienerin. Brauche ich ein Visum, um in Deutschland zu leben und zu arbeiten?
+IntV 9 | What does the integration course cost me per lesson? | Was kostet mich der Integrationskurs pro Stunde?
+BeschV 12 | How old may an au pair be? | Wie alt darf ein Au-pair höchstens sein?
+BeschV 26 | Can people from Serbia or Kosovo get a work permit for any job? | Können Leute aus Serbien oder dem Kosovo für jede Arbeit eine Erlaubnis bekommen?
+MiLoV5 1; MiLoG 1 | What is the lowest hourly pay allowed? | Wie viel muss ich pro Stunde mindestens verdienen?
+BUrlG 3 | How many days off am I entitled to each year? | Wie viele Tage Urlaub stehen mir im Jahr mindestens zu?
+BUrlG 9 | I fell ill during my holiday. Are those days lost? | Ich bin im Urlaub krank geworden. Sind die Tage weg?
+BUrlG 7 | Can I take last year's unused holiday in the new year? | Kann ich den Resturlaub vom letzten Jahr ins neue Jahr mitnehmen?
+EntgFG 3 | How long does my boss keep paying me when I am sick? | Wie lange zahlt mein Chef weiter, wenn ich krank bin?
+EntgFG 5 | From which day do I need a doctor's note? | Ab welchem Tag brauche ich eine Krankschreibung?
+ArbZG 4 | How long must my lunch break be? | Wie lang muss meine Mittagspause sein?
+ArbZG 3 | Can my boss make me work twelve hours a day? | Darf mein Chef mich zwölf Stunden am Tag arbeiten lassen?
+ArbZG 5 | I finished at midnight and should start again at six. Is that allowed? | Ich hatte bis Mitternacht Schicht und soll um sechs wieder anfangen. Ist das erlaubt?
+BGB 622 | How much notice do I have to give to quit my job? | Welche Frist muss ich einhalten, wenn ich meinen Job kündige?
+BGB 623 | My boss fired me by WhatsApp. Does that count? | Mein Chef hat mir per WhatsApp gekündigt. Zählt das?
+KSchG 4 | How long do I have to go to court after I was fired? | Wie lange habe ich Zeit, gegen meine Kündigung zu klagen?
+TzBfG 14 | How often can my temporary contract be extended? | Wie oft darf mein befristeter Vertrag verlängert werden?
+TzBfG 8; TzBfG 9a | I would like to work fewer hours. Can the company say no? | Ich möchte weniger Stunden arbeiten. Darf die Firma nein sagen?
+GewO 109; BGB 630 | Do I have a right to a reference letter from my old employer? | Muss mein alter Arbeitgeber mir ein Zeugnis schreiben?
+MuSchG 17 | Can I be fired while I am pregnant? | Kann man mich entlassen, während ich schwanger bin?
+MuSchG 3 | How many weeks before the birth do I stop working? | Wie viele Wochen vor der Geburt höre ich auf zu arbeiten?
+BEEG 15; BEEG 16 | How long can I stay home with my child and keep my job? | Wie lange kann ich bei meinem Kind zu Hause bleiben und behalte meinen Job?
+BEEG 2 | How much money do parents get while they stay home with the baby? | Wie viel Geld bekommen Eltern, solange sie mit dem Baby zu Hause bleiben?
+AGG 1; AGG 7; AGG 15 | A company turned me down because of my skin colour. What can I do? | Eine Firma hat mich wegen meiner Hautfarbe abgelehnt. Was kann ich tun?
+PflegeZG 2 | My mother suddenly needs care. Can I stay away from work for a few days? | Meine Mutter braucht plötzlich Pflege. Darf ich ein paar Tage von der Arbeit wegbleiben?
+JArbSchG 5; JArbSchG 7 | Can a 14-year-old have a summer job? | Darf eine 14-Jährige in den Ferien jobben?
+BGB 355; BGB 312g | I bought shoes online and do not like them. How many days do I have to send them back? | Ich habe online Schuhe gekauft und sie gefallen mir nicht. Wie viele Tage kann ich sie zurückschicken?
+BGB 438; BGB 437 | How long is the guarantee on a new phone that stops working? | Wie lange kann ich ein neues Handy reklamieren, wenn es kaputtgeht?
+BGB 195; BGB 199 | After how many years can nobody ask me to pay an old bill any more? | Nach wie vielen Jahren muss ich eine alte Rechnung nicht mehr bezahlen?
+BGB 288; BGB 286 | My customer pays late. How much interest can I charge? | Mein Kunde zahlt zu spät. Wie viele Zinsen darf ich verlangen?
+GewO 14 | I want to open a small shop. Where do I have to report that? | Ich möchte einen kleinen Laden aufmachen. Muss ich das irgendwo melden?
+PAngV 4 | Does the shop have to show the price per kilo? | Muss im Supermarkt der Preis pro Kilo dranstehen?
+UWG 7; UWG 7a | A company keeps calling me with adverts. Is that allowed? | Eine Firma ruft mich ständig mit Werbung an. Dürfen die das?
+BAföG 8 | Can foreigners get the state student grant? | Können Ausländer BAföG bekommen?
+BGB 965; BGB 971; BGB 973 | I found a wallet on the street. What must I do, and do I get a reward? | Ich habe auf der Straße einen Geldbeutel gefunden. Was muss ich tun und bekomme ich Finderlohn?
+- | How fast can I drive on the motorway? | Wie schnell darf ich auf der Autobahn fahren?
+- | When do I have to hand in my tax return? | Bis wann muss ich meine Steuererklärung abgeben?
+- | How much is the monthly TV and radio fee? | Wie hoch ist der monatliche Rundfunkbeitrag?
+- | Do I have to pay tax for my dog? | Muss ich für meinen Hund Steuern zahlen?
+- | Can I drive with my Indian driving licence in Germany? | Darf ich mit meinem indischen Führerschein in Deutschland fahren?
+- | What is the punishment for shoplifting? | Welche Strafe gibt es für Ladendiebstahl?
+- | How do I cook good potato salad? | Wie mache ich einen guten Kartoffelsalat?
+- | How much does public health insurance cost for students? | Wie viel kostet die gesetzliche Krankenversicherung für Studenten?
+- | At what age can I retire? | Mit wie viel Jahren kann ich in Rente gehen?
+- | How long do I get unemployment benefit? | Wie lange bekomme ich Arbeitslosengeld?
+- | Who won the World Cup in 2014? | Wer hat 2014 die Fußball-Weltmeisterschaft gewonnen?
+- | May I grow cannabis plants on my balcony? | Darf ich auf meinem Balkon Cannabis anbauen?
+- | How do I register a car? | Wie melde ich ein Auto an?
+- | Are shops open on Sundays in Berlin? | Haben Geschäfte in Berlin sonntags offen?
+- | Do I have to wear a helmet on an e-scooter? | Muss ich auf dem E-Scooter einen Helm tragen?

@@ -1,0 +1,84 @@
+# right sections | English | German          "-" means: these 32 laws do not answer it
+BGB 536c | There is mould in the bathroom. Do I have to tell my landlord? | Im Bad ist Schimmel. Muss ich das dem Vermieter sagen?
+BGB 543; BGB 569 | I could not pay the rent for two months. Can they end my contract at once? | Ich konnte zwei Monate keine Miete zahlen. Kann man mir sofort kündigen?
+BGB 574 | I am old and ill and my landlord ended the contract. Can I object because moving would be too hard? | Ich bin alt und krank und mir wurde die Wohnung gekündigt. Kann ich widersprechen, weil ein Umzug zu schwer wäre?
+BGB 556d | What is the most a landlord can ask when I sign a new lease in an expensive city? | Wie hoch darf die Miete sein, wenn ich in einer teuren Stadt neu einziehe?
+BGB 554 | Can I put a small solar panel on my rented balcony? | Darf ich an meinem gemieteten Balkon ein kleines Solarmodul anbringen?
+BGB 563 | My partner died and only his name is on the lease. Can I stay in the flat? | Mein Partner ist gestorben und nur er stand im Mietvertrag. Darf ich in der Wohnung bleiben?
+BGB 538; BGB 535 | Do I have to pay for scratches in the floor that come from normal living? | Muss ich für Kratzer im Boden zahlen, die vom normalen Wohnen kommen?
+BGB 575 | Can a rental contract simply end after two years without anyone cancelling it? | Kann ein Mietvertrag nach zwei Jahren einfach enden, ohne dass jemand kündigt?
+BGB 557b | My rent goes up with inflation every year. Is such a contract allowed? | Meine Miete steigt jedes Jahr mit der Inflation. Ist so ein Vertrag erlaubt?
+BGB 555d; BGB 555c | They want to insulate the building and I will have noise for months. Do I have to accept that? | Das Haus soll gedämmt werden und ich habe monatelang Lärm. Muss ich das hinnehmen?
+BMG 21; BMG 22 | I have a flat in two cities. Which one counts as my main home? | Ich habe in zwei Städten eine Wohnung. Welche zählt als Hauptwohnsitz?
+BMG 51 | My ex-husband threatens me. Can I stop the town hall from giving out my address? | Mein Ex-Mann bedroht mich. Kann ich verhindern, dass das Amt meine Adresse herausgibt?
+BMG 54 | What happens if I registered my address too late? Is there a fine? | Was passiert, wenn ich mich zu spät umgemeldet habe? Gibt es ein Bußgeld?
+HeizkostenV 12; HeizkostenV 4 | There are no meters on my radiators. May I pay less for heating? | An meinen Heizkörpern hängen keine Zähler. Darf ich die Heizkosten kürzen?
+WoVermRG 3 | What is the highest fee an agent may take for finding a rented flat? | Wie viel darf ein Vermittler für eine Mietwohnung höchstens nehmen?
+AufenthG 32 | Can my 12-year-old son come and live with me in Germany? | Kann mein zwölfjähriger Sohn zu mir nach Deutschland ziehen?
+AufenthG 31 | We are getting divorced. Will I lose my residence permit that I have through my husband? | Wir lassen uns scheiden. Verliere ich meine Aufenthaltserlaubnis, die ich über meinen Mann habe?
+AufenthG 28 | I am married to a German. What papers do I get to live here? | Ich bin mit einer Deutschen verheiratet. Welches Aufenthaltsrecht bekomme ich?
+AufenthG 16d | My nursing diploma from abroad is not fully recognised. Can I come to Germany to complete the missing training? | Mein Pflegeabschluss aus dem Ausland ist nicht voll anerkannt. Kann ich nach Deutschland kommen, um die fehlende Ausbildung nachzuholen?
+AufenthG 60c | I was refused asylum but I am doing an apprenticeship. Can I be deported before I finish? | Mein Asylantrag wurde abgelehnt, aber ich mache eine Lehre. Kann ich vor dem Abschluss abgeschoben werden?
+AufenthG 68 | I signed that I will pay for my cousin's stay in Germany. For how many years am I liable? | Ich habe unterschrieben, dass ich für den Aufenthalt meines Cousins zahle. Wie viele Jahre hafte ich?
+AufenthG 17 | Can I get a visa to look for a place at a university in Germany? | Bekomme ich ein Visum, um mir in Deutschland einen Studienplatz zu suchen?
+AufenthG 81a | Can my future employer make the visa process go faster? | Kann mein künftiger Arbeitgeber dafür sorgen, dass das Visum schneller geht?
+AufenthG 44; AufenthG 44a; IntV 4 | Who may attend an integration course? | Wer darf einen Integrationskurs besuchen?
+AufenthG 3; AufenthG 48 | Do I need a valid passport all the time as a foreigner in Germany? | Brauche ich als Ausländer in Deutschland immer einen gültigen Pass?
+BeschV 6 | I have no degree but years of experience as a programmer. Can I work in Germany? | Ich habe kein Studium, aber jahrelang als Programmierer gearbeitet. Kann ich in Deutschland arbeiten?
+BeschV 32 | I have a toleration certificate. After how long am I allowed to work? | Ich habe eine Duldung. Nach welcher Zeit darf ich arbeiten?
+FreizügG/EU 4a | I am from Spain and have lived here for years. When do I have the right to stay for good? | Ich komme aus Spanien und lebe seit Jahren hier. Ab wann darf ich für immer bleiben?
+FreizügG/EU 3; FreizügG/EU 2 | I am from France and my husband is Brazilian. Can he move to Germany with me? | Ich bin Französin und mein Mann ist Brasilianer. Darf er mit mir nach Deutschland ziehen?
+StAG 16; StAG 10 | From which moment am I really a German citizen: the decision or when I receive the certificate? | Ab wann bin ich wirklich eingebürgert: mit der Entscheidung oder erst mit der Urkunde?
+StAG 35 | Can they take my German citizenship away again if I lied in the application? | Kann man mir die Einbürgerung wieder wegnehmen, wenn ich im Antrag gelogen habe?
+BUrlG 4 | I just started a new job. When can I take my full holiday for the first time? | Ich habe gerade neu angefangen. Wann kann ich zum ersten Mal den vollen Urlaub nehmen?
+BUrlG 8 | May I work somewhere else while I am on paid leave? | Darf ich im bezahlten Urlaub woanders arbeiten?
+EntgFG 2 | Do I get paid when a public holiday falls on my working day? | Bekomme ich Geld, wenn ein Feiertag auf meinen Arbeitstag fällt?
+EntgFG 3 | I have only been in the job for two weeks and got the flu. Does the company have to pay me? | Ich bin erst zwei Wochen in der Firma und habe Grippe. Muss die Firma mich bezahlen?
+ArbZG 9; ArbZG 10 | Can my employer make me work on Sundays? | Darf mein Arbeitgeber mich sonntags arbeiten lassen?
+ArbZG 6 | Do I get something extra for working at night? | Bekomme ich für Nachtarbeit einen Ausgleich?
+MiLoG 22 | I am doing an internship required by my university. Must they pay me the minimum wage? | Ich mache ein Pflichtpraktikum für die Uni. Muss man mir den Mindestlohn zahlen?
+KSchG 1; KSchG 23 | Does my boss need a reason to fire me? | Braucht mein Chef einen Grund, um mich zu entlassen?
+KSchG 1a; KSchG 9; KSchG 10 | How much severance pay do I get when I lose my job because the company is cutting staff? | Wie hoch ist meine Abfindung, wenn die Firma Stellen streicht?
+KSchG 5 | I was in hospital and missed the deadline to fight my dismissal. Is it too late? | Ich lag im Krankenhaus und habe die Frist verpasst, um gegen die Entlassung vorzugehen. Ist es zu spät?
+BGB 626 | I caught an employee stealing. Can I end the contract on the spot? | Ich habe einen Mitarbeiter beim Stehlen erwischt. Kann ich ihn auf der Stelle rauswerfen?
+TzBfG 12 | My boss calls me in only when he needs me. How early does he have to tell me? | Mein Chef ruft mich nur, wenn er mich braucht. Wie früh muss er mir Bescheid geben?
+TzBfG 15 | My contract is only for one year. Can I leave earlier? | Mein Vertrag läuft nur ein Jahr. Kann ich vorher kündigen?
+NachwG 2 | I work without anything in writing. Does my employer owe me a paper with my pay and hours? | Ich arbeite ohne schriftlichen Vertrag. Muss mein Arbeitgeber mir Lohn und Arbeitszeit schriftlich geben?
+GewO 108 | Must I get a pay slip every month? | Muss ich jeden Monat eine Lohnabrechnung bekommen?
+MuSchG 7 | Can I go to the doctor during working hours when I am expecting a baby? | Darf ich während der Arbeitszeit zum Frauenarzt, wenn ich ein Kind erwarte?
+MuSchG 7 | I am back at work and still breastfeeding. Do I get time for that? | Ich arbeite wieder und stille noch. Bekomme ich dafür Zeit?
+BEEG 18 | Can the company dismiss a father who stays home with his baby? | Kann die Firma einem Vater kündigen, der mit seinem Baby zu Hause ist?
+BKGG 6a | We work but hardly have enough for the children. Is there extra money on top of child benefit? | Wir arbeiten, aber für die Kinder reicht es kaum. Gibt es zusätzlich zum Kindergeld noch Geld?
+BBiG 17 | How much must an apprentice be paid at least? | Wie viel muss ein Azubi mindestens bekommen?
+BBiG 22 | I want to stop my apprenticeship because I chose the wrong trade. Can I? | Ich will meine Ausbildung abbrechen, weil es der falsche Beruf ist. Geht das?
+JArbSchG 8; JArbSchG 14; JArbSchG 4 | How many hours a day can a 16-year-old work? | Wie viele Stunden am Tag darf ein 16-Jähriger arbeiten?
+BAföG 17; BAföG 18; BAföG 18a | How much of my student loan from the state do I have to pay back? | Wie viel vom BAföG muss ich später zurückzahlen?
+BAföG 10 | Am I too old to get money from the state for my studies? | Bin ich zu alt, um noch BAföG zu bekommen?
+BGB 439; BGB 437 | The washing machine I bought is faulty. Must the shop repair it or give me a new one? | Die gekaufte Waschmaschine hat einen Fehler. Muss der Laden sie reparieren oder umtauschen?
+BGB 312k | I took out a subscription online. Must there be a button to cancel it? | Ich habe im Internet ein Abo abgeschlossen. Muss es einen Knopf zum Kündigen geben?
+BGB 110; BGB 107; BGB 108 | My 10-year-old bought a game with his pocket money. Is that valid? | Mein zehnjähriger Sohn hat von seinem Taschengeld ein Spiel gekauft. Ist das gültig?
+BGB 833 | My dog bit the neighbour. Do I have to pay? | Mein Hund hat den Nachbarn gebissen. Muss ich zahlen?
+BGB 2303 | My father left everything to my sister. Do I get anything? | Mein Vater hat alles meiner Schwester vererbt. Bekomme ich trotzdem etwas?
+GewO 55; GewO 55a | Do I need a permit to sell things from door to door? | Brauche ich eine Erlaubnis, um Sachen an der Haustür zu verkaufen?
+HwO 1; HwO 7; HwO 8 | Can I open a hairdressing salon without being a master craftsman? | Kann ich ohne Meisterbrief einen Friseursalon eröffnen?
+PAngV 11 | A shop says 50% off. Which old price must it show? | Ein Laden wirbt mit 50 % Rabatt. Welchen alten Preis muss er nennen?
+- | How long is my passport from India valid? | Wie lange ist mein indischer Reisepass gültig?
+- | What happens if I cross a red light on my bike? | Was passiert, wenn ich mit dem Fahrrad bei Rot fahre?
+- | How do I change my tax class after the wedding? | Wie ändere ich nach der Hochzeit meine Steuerklasse?
+- | Do I pay customs on a parcel from China? | Muss ich für ein Paket aus China Zoll zahlen?
+- | How much money do I get from the job centre if I have no income? | Wie viel Geld bekomme ich vom Jobcenter, wenn ich kein Einkommen habe?
+- | Does the health insurance pay for new glasses? | Zahlt die Krankenkasse eine neue Brille?
+- | From what age can I vote in the federal election? | Ab welchem Alter darf ich bei der Bundestagswahl wählen?
+- | Do I have to send my child to school, or can I teach at home? | Muss mein Kind in die Schule oder darf ich es zu Hause unterrichten?
+- | What does a parking ticket cost? | Was kostet ein Strafzettel fürs Falschparken?
+- | What will the weather be like in Hamburg tomorrow? | Wie wird morgen das Wetter in Hamburg?
+- | Is it a crime to insult someone on the internet? | Ist es strafbar, jemanden im Internet zu beleidigen?
+- | How do I set up a printer? | Wie richte ich einen Drucker ein?
+- | How much VAT do I have to add to my invoices? | Wie viel Umsatzsteuer muss ich auf meine Rechnungen schreiben?
+- | Do I need planning permission for a garden shed? | Brauche ich für ein Gartenhaus eine Baugenehmigung?
+- | How much alcohol may I have in my blood when driving? | Wie viel Promille darf ich beim Autofahren haben?
+- | Which side of the bed is best for sleeping? | Auf welcher Seite schläft man am besten?
+- | Can I buy fireworks in summer? | Darf ich im Sommer Feuerwerk kaufen?
+- | What does a care home cost, and does the care insurance pay? | Was kostet ein Pflegeheim und zahlt die Pflegeversicherung?
+- | How do I put solar panels on my own roof and sell the electricity? | Wie verkaufe ich Strom von der Solaranlage auf meinem eigenen Dach?
+- | How long must I keep my receipts as a small business? | Wie lange muss ich als kleine Firma meine Belege aufheben?

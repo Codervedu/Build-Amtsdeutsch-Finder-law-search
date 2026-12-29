@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amtsdeutsch Finder: everyday questions, German law</title>
+<meta name="description" content="Ask in everyday English or German and find the section of German law, with its source. Runs in your browser.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="ask">
+    <h1>Ask in everyday words. <br class="big">Find the paragraph of German law.</h1>
+    <form id="form">
+      <label for="question">Your question, in English or German</label>
+      <textarea id="question" rows="2" maxlength="600" required placeholder="How much notice do I have to give when I move out?"></textarea>
+      <button id="go" disabled>Find the paragraph</button>
+      <p class="quiet">Your question stays in this browser. This is information, not legal advice.</p>
+    </form>
+    <div class="examples">
+      <h2>Or try one of these</h2>
+      <ul id="examples"></ul>
+    </div>
+  </section>
+
+  <section class="hall" aria-label="Results">
+    <div class="board">
+      <p class="status" id="status" role="status">Loading the laws</p>
+      <ol id="calls"></ol>
+    </div>
+    <article class="sheet" id="sheet" tabindex="-1" hidden></article>
+  </section>
+
+  <section class="notes">
+    <div>
+      <h2>How often is it right?</h2>
+      <p id="right"></p>
+      <table id="scores"></table>
+      <p id="earlier"></p>
+      <p id="real"></p>
+      <p>If nothing comes close, the board says so. <span id="unsure"></span></p>
+    </div>
+    <div>
+      <h2>How it works</h2>
+      <p>A small language model turns your question into 384 numbers that stand for its meaning. All 11,294 passages of the 32 laws have such numbers too, and the closest ones are called up. The model learned from real questions to lawyers and the paragraphs named in the answers. For 908 paragraphs that seemed to matter most in daily life, an AI model also wrote one line in everyday words, and the search reads those too.</p>
+      <p>Nothing here writes an answer to your question. You always read the law itself.</p>
+    </div>
+    <div>
+      <h2>What it cannot do</h2>
+      <ul>
+        <li>It covers 32 federal laws. Tax, traffic, social insurance, crime and everything the states decide are missing.</li>
+        <li>A paragraph rarely stands alone. Exceptions are often in the next one, or in a court decision.</li>
+        <li>The lines in everyday words and the English titles come from AI models and can be wrong. Only the German text counts.</li>
+        <li>Laws change. Open the official text before you rely on it.</li>
+      </ul>
+      <p>For real cases, ask a tenants' association, a trade union, the free <a href="https://www.make-it-in-germany.com/en/">Make it in Germany</a> advice service or a lawyer.</p>
+    </div>
+    <div class="wide">
+      <h2>The 32 laws</h2>
+      <ul id="laws"></ul>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Code and tests are on <a href="https://github.com/Codervedu/amtsdeutsch-finder">GitHub</a>. Law texts from <a href="https://www.gesetze-im-internet.de">gesetze-im-internet.de</a>, collected by <a href="https://github.com/kmein/gesetze">kmein/gesetze</a>, as of <span id="date"></span>. This is a private learning project with no connection to any authority.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

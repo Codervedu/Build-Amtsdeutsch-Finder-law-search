@@ -1,0 +1,41 @@
+# Written after the search was finished and frozen, and scored once.   right sections | English | German
+BGB 540; BGB 553 | I am going abroad for half a year. Can somebody else live in my flat until I am back? | Ich gehe für ein halbes Jahr ins Ausland. Kann solange jemand anderes in meiner Wohnung wohnen?
+BGB 541; BGB 543 | The people I rent to are loud every night although I have warned them. What can I do as the owner? | Meine Mieter sind jede Nacht laut, obwohl ich sie abgemahnt habe. Was kann ich als Eigentümer tun?
+BGB 546a | My tenant should have left in March but is still there. Do I get money for that time? | Mein Mieter sollte im März ausziehen, ist aber noch da. Bekomme ich Geld für diese Zeit?
+BGB 548 | The landlord found damage a year after I left. Is he still allowed to send me a bill? | Der Vermieter hat ein Jahr nach meinem Auszug Schäden entdeckt. Darf er mir noch eine Rechnung schicken?
+BGB 536a | The tap was dripping, nobody came, so I called a plumber. Who gives me my money back? | Der Wasserhahn tropfte, niemand kam, also habe ich einen Klempner gerufen. Wer gibt mir das Geld zurück?
+BGB 568 | Is it enough to send an e-mail to get out of my lease? | Reicht eine E-Mail, um meinen Mietvertrag zu beenden?
+BGB 577 | The flat I live in is going to be sold. Do I get the first chance to buy it? | Die Wohnung, in der ich wohne, soll verkauft werden. Darf ich sie als Erster kaufen?
+BGB 556g | I think I have been overpaying since I moved in, the rent is above the legal cap. Do I get it back? | Ich glaube, ich zahle seit dem Einzug zu viel, die Miete liegt über der Mietpreisbremse. Bekomme ich das zurück?
+BGB 559 | They put in new windows. How much more may they ask me to pay each month? | Es wurden neue Fenster eingebaut. Wie viel mehr darf man jetzt im Monat von mir verlangen?
+BGB 613a | Our firm was bought by another one. Does my contract stay the same? | Unsere Firma wurde von einer anderen gekauft. Bleibt mein Arbeitsvertrag gleich?
+BGB 614 | On what day does my salary have to be in my account? | Wann muss mein Gehalt auf dem Konto sein?
+BGB 616 | My little daughter has a fever and I have to stay with her. Do I still get paid? | Meine kleine Tochter hat Fieber und ich muss bei ihr bleiben. Bekomme ich trotzdem Lohn?
+BGB 629 | I have been given notice. May I go to an interview during working hours? | Mir wurde gekündigt. Darf ich während der Arbeitszeit zu einem Vorstellungsgespräch?
+BUrlG 7 | I am leaving the company with ten days off left over. Do they pay me for them? | Ich verlasse die Firma und habe noch zehn freie Tage übrig. Werden die ausgezahlt?
+BUrlG 11 | How is my pay worked out while I am on vacation? | Wie wird mein Lohn berechnet, während ich im Urlaub bin?
+ArbZG 16 | Does the company have to write down how long I work? | Muss die Firma aufschreiben, wie lange ich arbeite?
+KSchG 3; KSchG 1 | Can I complain to the works council about being let go? | Kann ich mich beim Betriebsrat beschweren, weil ich entlassen wurde?
+MuSchG 9; MuSchG 10; MuSchG 11 | I am expecting and have to lift heavy boxes at work. Must that change? | Ich bin schwanger und muss bei der Arbeit schwere Kisten heben. Muss sich das ändern?
+MuSchG 19; MuSchG 20 | What do I live on in the weeks around the birth when I am not working? | Wovon lebe ich in den Wochen rund um die Geburt, wenn ich nicht arbeite?
+BEEG 1 | Can both mum and dad get money from the state for looking after the newborn? | Können Mama und Papa beide Geld vom Staat bekommen, wenn sie sich um das Neugeborene kümmern?
+BKGG 6; BKGG 1 | How much do I get each month for my two kids? | Wie viel bekomme ich jeden Monat für meine zwei Kinder?
+PflegeZG 3 | I want to look after my sick father at home for some months. Will my job wait for me? | Ich möchte meinen kranken Vater ein paar Monate zu Hause pflegen. Bleibt meine Stelle erhalten?
+AGG 19; AGG 20 | A club did not let me in because I look foreign. Is that legal? | Ein Club hat mich nicht reingelassen, weil ich ausländisch aussehe. Ist das erlaubt?
+AGG 3 | My colleague keeps touching me and making jokes about sex. What does the law call that? | Mein Kollege fasst mich ständig an und macht sexuelle Witze. Wie nennt das Gesetz das?
+JArbSchG 19 | My son is 16 and in training. How many days of holiday does he get? | Mein Sohn ist 16 und macht eine Ausbildung. Wie viele Urlaubstage bekommt er?
+BBiG 20 | How long is the trial time at the start of training for a trade? | Wie lange dauert die Probezeit in der Ausbildung?
+BBiG 16 | My apprenticeship is over. What kind of certificate do they owe me? | Meine Ausbildung ist vorbei. Was für ein Zeugnis steht mir zu?
+AufenthG 5 | What does the immigration office check before anybody gets a permit? | Was prüft die Ausländerbehörde, bevor jemand eine Erlaubnis bekommt?
+AufenthG 18b | I have a university degree from abroad and a job offer in Munich. Which permit do I need? | Ich habe einen Hochschulabschluss aus dem Ausland und ein Jobangebot in München. Welchen Aufenthaltstitel brauche ich?
+AufenthG 16a | I would like to learn a trade in Germany. Is there a visa for vocational training? | Ich möchte in Deutschland einen Beruf lernen. Gibt es ein Visum für eine Ausbildung?
+AufenthG 36 | Can my parents move in with me here in Germany? | Können meine Eltern zu mir nach Deutschland ziehen?
+AufenthG 6 | My sister from India wants to visit me for two months. What kind of visa is that? | Meine Schwester aus Indien will mich zwei Monate besuchen. Was für ein Visum ist das?
+StAG 3 | In what ways can a person get the German passport at all? | Auf welchen Wegen kann man überhaupt Deutscher werden?
+StAG 9 | I am married to a German. Do I get citizenship sooner? | Ich bin mit einem Deutschen verheiratet. Werde ich schneller eingebürgert?
+BGB 323; BGB 437; BGB 440 | The shop has tried to repair my laptop three times. Can I just get my money back? | Der Laden hat meinen Laptop schon dreimal repariert. Kann ich einfach mein Geld zurückbekommen?
+BGB 475b; BGB 327f; BGB 475c | How long does the maker or seller have to give me updates for my smart TV? | Wie lange muss man mir Updates für meinen Smart-TV liefern?
+BGB 241a | A parcel came with things I did not order and now they want money. Must I pay? | Es kam ein Paket mit Sachen, die ich nicht bestellt habe, und jetzt wollen sie Geld. Muss ich zahlen?
+BGB 488 | I lent a friend 500 euros without a date. When can I ask for it back? | Ich habe einem Freund 500 Euro ohne Termin geliehen. Wann kann ich sie zurückverlangen?
+BGB 1356; BGB 1360; BGB 1353 | What do husband and wife owe each other in a marriage? | Was schulden sich Eheleute in der Ehe?
+BGB 2247 | Can I write my will myself at the kitchen table? | Kann ich mein Testament selbst am Küchentisch schreiben?

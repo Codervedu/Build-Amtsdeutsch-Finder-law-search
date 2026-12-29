@@ -1,0 +1,9 @@
+numpy
+scipy
+snowballstemmer
+torch
+transformers>=5
+tokenizers<1
+safetensors
+wordfreq
+sentencepiece
