@@ -2,12 +2,12 @@
 
 Ask in everyday English or German and find the paragraph of German law that fits, with its source.
 
-**[Try it in the browser](https://codervedu.github.io/amtsdeutsch-finder/)**: your question never leaves the page.
+**[Try it in the browser](https://codervedu.github.io/Build-Amtsdeutsch-Finder-law-search/)**: your question never leaves the page.
 
 ![Someone asks how much notice they have to give to move out. A waiting-room board calls § 573c BGB and shows the law beside it](docs/demo.gif)
 
 ```bash
-git clone https://github.com/Codervedu/amtsdeutsch-finder && cd amtsdeutsch-finder
+git clone https://github.com/Codervedu/Build-Amtsdeutsch-Finder-law-search && cd Build-Amtsdeutsch-Finder-law-search
 node web/src/cli.ts "How much notice do I have to give when I want to move out of my flat?" --count 1
 ```
 
